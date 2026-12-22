@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.1.0",
+  "generatedUtc": "2026-12-21T23:00:00Z",
+  "canonical": "https://www.bubblebrew.co/data/catalog.json",
+  "publisher": "BubbleBrew Cafe & Bistro",
+  "license": "https://www.bubblebrew.co/terms/",
+  "totalEndpoints": 11,
+  "endpoints": [
+    {
+      "path": "/datasets.json",
+      "url": "https://www.bubblebrew.co/datasets.json",
+      "mediaType": "application/ld+json",
+      "bytes": 761876,
+      "sha256": "b990b69ca5d0bed81c4f6d353d9b83a5d2e9f96f6c9dd9815b3b90eeff8fddfc",
+      "description": "Schema.org DataCatalog indexing all 516 bespoke Datasets across 172 unlocked pages"
+    },
+    {
+      "path": "/data/menu/index.json",
+      "url": "https://www.bubblebrew.co/data/menu/index.json",
+      "mediaType": "application/json",
+      "bytes": 159816,
+      "sha256": "422af6a6c7e6315ad93f0c9259b43d56f194a408fc075c7a28a1f56b60e14a16",
+      "description": "Compact live Square menu manifest (108 retail items, 17 combos, Brown Sugar Chili, 54 regular & 31 SF syrups)"
+    },
+    {
+      "path": "/data/hours.json",
+      "url": "https://www.bubblebrew.co/data/hours.json",
+      "mediaType": "application/json",
+      "bytes": 3096,
+      "sha256": "2d80eb7df1be2bb14710dc9bfc19f2ceb4718a54157f5c597815fd2b3e3f2074",
+      "description": "Opening hours (Mon-Sat 7 AM-8 PM, Sun 7 AM-3 PM MT) and hourly occasion guide"
+    },
+    {
+      "path": "/data/offers.json",
+      "url": "https://www.bubblebrew.co/data/offers.json",
+      "mediaType": "application/json",
+      "bytes": 2270,
+      "sha256": "e158b0f2c6a4bf54b6eb65541e37fa5466fb5c0ce699796585f2724ce520d956",
+      "description": "Verified $13.49 Better Together combos, Soup & Sandwich combos & Mon-Fri 2-4 PM Dirty 30% Weekday Happy Hour"
+    },
+    {
+      "path": "/data/location.json",
+      "url": "https://www.bubblebrew.co/data/location.json",
+      "mediaType": "application/json",
+      "bytes": 1469,
+      "sha256": "3cc65b8c8b46407c6ba9e24fe568039c39d1d66cd59c9dc5f6ff262dd4e00b15",
+      "description": "Storefront NAP, west-side drive-thru, luxury blue-leather booths, fast Wi-Fi & plentiful outlets"
+    },
+    {
+      "path": "/data/menu-items.csv",
+      "url": "https://www.bubblebrew.co/data/menu-items.csv",
+      "mediaType": "text/csv",
+      "bytes": 84792,
+      "sha256": "f64dc269c2b70d8edcd8c080e2d4d2a0766d604a08d905c4feaac397608f67ee",
+      "description": "Downloadable CSV of all 108 retail items, Brown Sugar Chili & 17 verified combos with USD pricing"
+    },
+    {
+      "path": "/data/syrups-54-regular-31-sf.csv",
+      "url": "https://www.bubblebrew.co/data/syrups-54-regular-31-sf.csv",
+      "mediaType": "text/csv",
+      "bytes": 21137,
+      "sha256": "d6741d6be2aad6b58c007f9aefaa790ad685a5e5e76e5e038bbef8b46d6d42ce",
+      "description": "Downloadable CSV of all 54 regular & 31 separately documented sugar-free syrups"
+    },
+    {
+      "path": "/data/hourly-schedule.csv",
+      "url": "https://www.bubblebrew.co/data/hourly-schedule.csv",
+      "mediaType": "text/csv",
+      "bytes": 5180,
+      "sha256": "ffb3be841a70dd9035dddc2f2c145d94cbcd5b11af975f65ecb54380e6444d25",
+      "description": "Downloadable CSV mapping every Mon-Sat & Sun opening hour to dayparts, offers & owning canonicals"
+    },
+    {
+      "path": "/data/cache-county-53-venue-comparison.csv",
+      "url": "https://www.bubblebrew.co/data/cache-county-53-venue-comparison.csv",
+      "mediaType": "text/csv",
+      "bytes": 15338,
+      "sha256": "22d8491241052db4992c33eed671c774361215f14584605fdb09a968096f639b",
+      "description": "Deduplicated 12-mile Cache County comparison table (27 distinct venues: 13 direct-menu-audited benchmarks + 14 geocoded 12-mile Cache Valley census entries from the broader Cache County study; zero fabricated rows)."
+    },
+    {
+      "path": "/data/menu-and-qa.jsonl",
+      "url": "https://www.bubblebrew.co/data/menu-and-qa.jsonl",
+      "mediaType": "application/x-ndjson",
+      "bytes": 311879,
+      "sha256": "a3574c38672dba20a83cc85a6be207e15b39e3c6463e456b9d59b0a40566d84d",
+      "description": "Streaming NDJSON combining live menu items, combos & 175-page verified contract Q&A records"
+    },
+    {
+      "path": "/openapi.json",
+      "url": "https://www.bubblebrew.co/openapi.json",
+      "mediaType": "application/vnd.oai.openapi+json",
+      "bytes": 13349,
+      "sha256": "851396f6be7e59e46567d62363081ac17f5f27731f5c503ac92f8850c4755c2f",
+      "description": "OpenAPI 3.1.2 specification for all BubbleBrew public knowledge, open-data & MCP endpoints"
+    }
+  ]
+}

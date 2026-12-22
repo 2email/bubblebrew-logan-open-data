@@ -1,0 +1,92 @@
+{
+  "repository": "bubblebrew-logan-open-data",
+  "publisher": "BubbleBrew Cafe & Bistro",
+  "canonical_origin": "https://www.bubblebrew.co/",
+  "synced_at_utc": "2026-12-22T00:10:24Z",
+  "files": [
+    {
+      "file": "datasets.json",
+      "canonical_url": "https://www.bubblebrew.co/datasets.json",
+      "content_type": "application/ld+json; charset=utf-8",
+      "bytes": 761876,
+      "sha256": "b990b69ca5d0bed81c4f6d353d9b83a5d2e9f96f6c9dd9815b3b90eeff8fddfc"
+    },
+    {
+      "file": "catalog.json",
+      "canonical_url": "https://www.bubblebrew.co/data/catalog.json",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 4551,
+      "sha256": "8ce5712f07acf3005b8699fc12843cbd3ca12b9daa775abad58de401b1c3724f"
+    },
+    {
+      "file": "menu-index.json",
+      "canonical_url": "https://www.bubblebrew.co/data/menu/index.json",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 159816,
+      "sha256": "422af6a6c7e6315ad93f0c9259b43d56f194a408fc075c7a28a1f56b60e14a16"
+    },
+    {
+      "file": "hours.json",
+      "canonical_url": "https://www.bubblebrew.co/data/hours.json",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 3096,
+      "sha256": "2d80eb7df1be2bb14710dc9bfc19f2ceb4718a54157f5c597815fd2b3e3f2074"
+    },
+    {
+      "file": "offers.json",
+      "canonical_url": "https://www.bubblebrew.co/data/offers.json",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2270,
+      "sha256": "e158b0f2c6a4bf54b6eb65541e37fa5466fb5c0ce699796585f2724ce520d956"
+    },
+    {
+      "file": "location.json",
+      "canonical_url": "https://www.bubblebrew.co/data/location.json",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1469,
+      "sha256": "3cc65b8c8b46407c6ba9e24fe568039c39d1d66cd59c9dc5f6ff262dd4e00b15"
+    },
+    {
+      "file": "menu-items.csv",
+      "canonical_url": "https://www.bubblebrew.co/data/menu-items.csv",
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 84792,
+      "sha256": "f64dc269c2b70d8edcd8c080e2d4d2a0766d604a08d905c4feaac397608f67ee"
+    },
+    {
+      "file": "syrups-54-regular-31-sf.csv",
+      "canonical_url": "https://www.bubblebrew.co/data/syrups-54-regular-31-sf.csv",
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 20545,
+      "sha256": "8d871824beb2b536d89ce400a89ca9ef6d37a169631ca2955cb6373adf6c8913"
+    },
+    {
+      "file": "hourly-schedule.csv",
+      "canonical_url": "https://www.bubblebrew.co/data/hourly-schedule.csv",
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 6109,
+      "sha256": "98f48cbdf06f82743d4f1c77e06476e53ba7074a717e1851c82c63a650120437"
+    },
+    {
+      "file": "cache-county-53-venue-comparison.csv",
+      "canonical_url": "https://www.bubblebrew.co/data/cache-county-53-venue-comparison.csv",
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 12337,
+      "sha256": "701db5684d8819663088a0d38c79f1b8c3a781e0f18e98ea7b82993c64f84907"
+    },
+    {
+      "file": "menu-and-qa.jsonl",
+      "canonical_url": "https://www.bubblebrew.co/data/menu-and-qa.jsonl",
+      "content_type": "application/x-ndjson; charset=utf-8",
+      "bytes": 311879,
+      "sha256": "a3574c38672dba20a83cc85a6be207e15b39e3c6463e456b9d59b0a40566d84d"
+    },
+    {
+      "file": "openapi.json",
+      "canonical_url": "https://www.bubblebrew.co/openapi.json",
+      "content_type": "application/vnd.oai.openapi+json; charset=utf-8",
+      "bytes": 13349,
+      "sha256": "851396f6be7e59e46567d62363081ac17f5f27731f5c503ac92f8850c4755c2f"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedUtc": "2026-12-21T22:15:00Z",
+  "canonical": "https://www.bubblebrew.co/data/location.json",
+  "businessName": "BubbleBrew Cafe & Bistro",
+  "address": {
+    "streetAddress": "185 E Cache Valley Blvd Suite 105",
+    "addressLocality": "Logan",
+    "addressRegion": "UT",
+    "postalCode": "84341",
+    "addressCountry": "US",
+    "landmark": "Northeast corner next to Paul Mitchell on North Logan US-89/91 corridor"
+  },
+  "contact": {
+    "phone": "+1-435-767-7867",
+    "displayPhone": "(435) 767-7867",
+    "email": "admin@bubblebrew.co"
+  },
+  "serviceChannels": [
+    "Fast Counter Order-Then-Sit Dine-In",
+    "Dedicated West-Side Drive-Thru Lane",
+    "Fast Online Order-Ahead Pickup (order.bubblebrew.co)",
+    "Group & Office Catering (58 catering SKUs)"
+  ],
+  "interiorAndAmenities": {
+    "seating": "Luxury blue leather chairs with gold accents, abundant spacious booths, brushed-gold serviceware",
+    "wifi": "Fast complimentary Wi-Fi",
+    "powerOutlets": "Plentiful power outlets for study and remote work",
+    "familyFriendly": true,
+    "kidFriendly": true,
+    "parking": "Convenient on-site plaza parking plus dedicated west-side drive-thru"
+  },
+  "serviceCorridor": [
+    "Logan",
+    "North Logan",
+    "Providence",
+    "Hyde Park",
+    "Smithfield",
+    "Hyrum",
+    "Nibley",
+    "River Heights",
+    "Millville",
+    "Wellsville",
+    "Logan Canyon Gateway",
+    "Bear Lake US-89/91 Corridor"
+  ]
+}

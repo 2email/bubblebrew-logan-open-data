@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedUtc": "2026-12-21T22:15:00Z",
+  "canonical": "https://www.bubblebrew.co/data/hours.json",
+  "timezone": "America/Denver",
+  "weeklyOpeningHours": 86,
+  "regularSchedule": [
+    {
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "07:00",
+      "closes": "20:00",
+      "openHoursPerDay": 13
+    },
+    {
+      "days": [
+        "Sunday"
+      ],
+      "opens": "07:00",
+      "closes": "15:00",
+      "openHoursPerDay": 8
+    }
+  ],
+  "allDayMenuPolicy": "Full breakfast, artisan sandwiches, fresh-made soups, Brown Sugar Chili, coffee/espresso, matcha, chai, hot chocolates, dirty sodas, soda floats, and desserts are served continuously from open to close.",
+  "hourlyOccasionGuide": [
+    {
+      "hour": "07:00-08:00",
+      "days": "Mon-Sun",
+      "emphasis": "Early breakfast, commute espresso, Burrito Supreme, west drive-thru"
+    },
+    {
+      "hour": "08:00-09:00",
+      "days": "Mon-Sun",
+      "emphasis": "BubbleBrew Signature Sandwich ($11.99), Croissant Sandwich ($9.99), artisanal sourdough toasts"
+    },
+    {
+      "hour": "09:00-10:00",
+      "days": "Mon-Sun",
+      "emphasis": "Baked German Pancakes ($8.99), Mini Pancakes, Campfire Cold Brew & Ujido Matcha"
+    },
+    {
+      "hour": "10:00-11:00",
+      "days": "Mon-Sun",
+      "emphasis": "Brunch booth seating, luxury blue-leather lounge, study & remote-work start"
+    },
+    {
+      "hour": "11:00-12:00",
+      "days": "Mon-Sun",
+      "emphasis": "Early lunch artisan sandwiches, hand-pressed Home Style Tomato Soup & Loaded Potato Corn Chowder"
+    },
+    {
+      "hour": "12:00-13:00",
+      "days": "Mon-Sun",
+      "emphasis": "Peak lunch $13.49 Better Together combos, office box lunches, fast online pickup"
+    },
+    {
+      "hour": "13:00-14:00",
+      "days": "Mon-Sun",
+      "emphasis": "Late lunch, study & remote work with fast Wi-Fi & plentiful power outlets"
+    },
+    {
+      "hour": "14:00-15:00",
+      "days": "Mon-Sun",
+      "emphasis": "Mon-Fri Dirty 30% Weekday Happy Hour starts (2-4 PM POS); Sun final hour before 3 PM close"
+    },
+    {
+      "hour": "15:00-16:00",
+      "days": "Mon-Sat",
+      "emphasis": "Mon-Fri Dirty 30% Weekday Happy Hour final hour (ends 4:00 PM); after-school sodas, floats & warm PB&J"
+    },
+    {
+      "hour": "16:00-17:00",
+      "days": "Mon-Sat",
+      "emphasis": "Early dinner, after-work west drive-thru pickup, hot artisan melts & soup combos"
+    },
+    {
+      "hour": "17:00-18:00",
+      "days": "Mon-Sat",
+      "emphasis": "Family dinner in booths, Brown Sugar Chili, breakfast-for-dinner plates & $13.49 combos"
+    },
+    {
+      "hour": "18:00-19:00",
+      "days": "Mon-Sat",
+      "emphasis": "Casual date night, gourmet hot chocolates, Ujido matcha, spiced chai, soups & melts"
+    },
+    {
+      "hour": "19:00-20:00",
+      "days": "Mon-Sat",
+      "emphasis": "Evening gourmet hot drinks, $6.99 soda floats for any flavor, desserts & final dinner orders before 8:00 PM"
+    }
+  ]
+}

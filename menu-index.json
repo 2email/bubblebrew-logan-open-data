@@ -1,0 +1,3220 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedUtc": "2026-12-21T22:15:00Z",
+  "sourceSyncedAt": "2026-12-21T21:07:05.712Z",
+  "canonical": "https://www.bubblebrew.co/data/menu/index.json",
+  "officialMenuUrl": "https://menu.bubblebrew.co/",
+  "onlineOrderingUrl": "https://order.bubblebrew.co/s/order?location=L60VZJNMP7KA6",
+  "availabilityPolicy": "All published BubbleBrew menu items are available during regular open hours (Mon-Sat 7:00 AM-8:00 PM; Sun 7:00 AM-3:00 PM); see categories and combos below for the complete verified food, soup, chili, coffee, and dirty soda inventory.",
+  "counts": {
+    "retailItems": 108,
+    "categories": 19,
+    "nativeCombos": 11,
+    "soupCombos": 6,
+    "totalDistinctCombos": 17,
+    "displayOnlyChiliIncludedSeparately": true,
+    "regularSyrups": 54,
+    "sugarFreeSyrups": 31,
+    "flavorFamilies": 61,
+    "sharedFlavorFamilies": 24,
+    "sodaBases": 23,
+    "milkOptions": 7,
+    "artisanSandwiches": 8,
+    "freshMadeSoups": 2,
+    "chiliBowls": 1,
+    "gourmetHotChocolates": 7,
+    "ujidoMatchas": 9,
+    "chais": 8
+  },
+  "ownerVerifiedCraftNotes": {
+    "breads": [
+      "Locally sourced Cache Valley artisan sourdough (note: traditional sourdough, not a certified celiac-safe gluten-free kitchen)",
+      "Toasted ciabatta",
+      "Flaky butter croissant",
+      "House-made golden French toast (Monte Cristo)"
+    ],
+    "artisanSignatureDetails": {
+      "Monte Cristo": "House-made golden French toast, ham, turkey, melted cheese, served with berry jam and optional spicy jelly",
+      "Chicken Pesto": "Ciabatta, real roasted chicken breast, house-made basil pesto, vine tomato, feta, aged balsamic glaze",
+      "Tomato Grilled Cheese": "Locally sourced Cache Valley artisan sourdough, melty cheese, fresh tomato, basil, honey or hot honey drizzle",
+      "Bubbles Warm PB&J": "Locally sourced Cache Valley artisan sourdough, peanut butter, ruby jam, warm oozing melted marshmallow fluff",
+      "BubbleBrew Club": "Flaky butter croissant, turkey, bacon, cheese, savory tomato jam, guacamole",
+      "Chipotle Chicken": "Ciabatta, seared chipotle chicken, cheese, lettuce, chipotle aioli, hot honey drizzle",
+      "Sweet & Savory Turkey": "Ciabatta, sliced turkey, crisp fresh red apple slices, cheese, garlic aioli, hot honey drizzle",
+      "Turkey Bacon Ranch": "Ciabatta, turkey, bacon, cheese, lettuce, creamy ranch",
+      "Brown Sugar Honey Ham (Seasonal Holiday Specialty)": "Holiday specialty sandwich topped with brown sugar glaze and pomegranate seeds; seasonal holiday offering without a year-round fixed retail price"
+    },
+    "soupsAndChili": [
+      {
+        "name": "Home Style Tomato Soup",
+        "notes": "Fresh-made from hand-pressed real tomatoes",
+        "cupUsd": 5.69,
+        "twoCupsUsd": 8.29
+      },
+      {
+        "name": "Loaded Potato Corn Chowder",
+        "notes": "Fresh-made with local premium ingredients",
+        "cupUsd": 5.69,
+        "twoCupsUsd": 8.29
+      },
+      {
+        "name": "Brown Sugar Chili",
+        "notes": "Signature fresh-made chili; optional cheese +$0.99",
+        "smallUsd": 5.69,
+        "largeUsd": 8.29,
+        "cheeseAddOnUsd": 0.99,
+        "rawRecord": {
+          "id": "ABSJ655YWJ3CK6IPKLJUPNGW",
+          "available": true,
+          "syncedAt": "2026-12-21T21:07:04.539Z",
+          "source": "Square Catalog",
+          "inStoreOnly": false,
+          "name": "Brown Sugar Chili",
+          "small": 569,
+          "large": 829,
+          "cheese": 99
+        }
+      }
+    ],
+    "sodaFloats": {
+      "name": "Soda Float",
+      "priceUsd": 6.99,
+      "customization": "Available with any BubbleBrew dirty soda flavor or base"
+    }
+  },
+  "categories": [
+    {
+      "name": "Bakery",
+      "itemCount": 4,
+      "items": [
+        {
+          "id": "AZDRHTONAPUPTIKUEGAXO3JU",
+          "name": "Cinnamon Crumble Cake",
+          "description": "Warm, freshly baked Cinnamon Crumble Cake brings a sweet cinnamon flavor and a crumbly topping to your cafe visit. Enjoy it as a treat on its own, share a sweet bite after lunch, or pair it with a coffee creation for a relaxed breakfast or brunch stop. Cinnamon sweetness and a crumbly topping make this cake a comforting partner for a classic latte or chai. Enjoy it as a sweet cafe treat at BubbleBrew Cafe & Bistro in Logan, Utah, whether you are adding something to brunch or finishing a savory bistro meal. Available during regular business hours alongside breakfast anytime, lunch and dinner.",
+          "categories": [
+            "Bakery"
+          ],
+          "variations": [
+            {
+              "id": "N46RCGH6D62SOZWIAULM6JZ4",
+              "name": "Regular",
+              "priceUsd": 6.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b373ce794437b6406a3bdd467fd0c030b31de910/original.png"
+        },
+        {
+          "id": "PNDO25OV5AN3XYE6GNHSG4GW",
+          "name": "Glazed Donut",
+          "description": "A glazed donut brings a sweet finish to a meal or a treat of its own at BubbleBrew Cafe & Bistro in Logan, Utah. Enjoy a donut with a coffee creation, choose a sweet bite after lunch or dinner, or make it part of a breakfast or brunch visit. Our cafe and bistro serves breakfast anytime alongside sandwiches, soups, chili, Signature Dirty Sodas and other treats throughout regular open hours. Browse the menu to build your own pairing.",
+          "categories": [
+            "Bakery"
+          ],
+          "variations": [
+            {
+              "id": "6WSOSIETGUYV6JYWIWE6ZKQR",
+              "name": "Regular",
+              "priceUsd": 2.5
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a3a2c939eeeaded71aeaf5c5dc0d21cf23e91d62/original.jpeg"
+        },
+        {
+          "id": "WUQBFNBD342JLAHRG6GXW7LE",
+          "name": "Cookies",
+          "description": "Enjoy homemade cookies from BubbleBrew's bakery menu, with available flavors rotating. Pick your favorite from the current selection for a sweet cafe treat, add one to your coffee stop, or make it the finish to a bistro meal. Pick from the current cookie selection and enjoy a sweet bite with a latte, chai or Signature Dirty Soda. Available flavors rotate, so ask about the cookies on offer when you visit BubbleBrew Cafe & Bistro in Logan, Utah. Add one to breakfast or brunch, or enjoy a cookie after lunch or dinner during regular business hours.",
+          "categories": [
+            "Bakery"
+          ],
+          "variations": [
+            {
+              "id": "W6CCN4LXWTDWWDWYFJWK3A4E",
+              "name": "Regular",
+              "priceUsd": 2.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/61358b908e0f27bcfd6e57461053a97501772ffb/original.jpeg"
+        },
+        {
+          "id": "BL2DSMATM2GGCCTF5V2W6ZT6",
+          "name": "Jon's Table Graze Cup",
+          "description": "Artisan meats, cheeses, and fresh fruit come together in Jon's Table Graze Cup. Enjoy a savory and sweet combination in a convenient cup, with a variety of textures and flavors for a snack or an addition to your cafe meal. The mix of savory meats, cheese and fresh fruit makes this a convenient graze cup for a cafe snack or an addition to your meal. Enjoy it with a Signature Dirty Soda at BubbleBrew Cafe & Bistro in Logan, Utah. Explore food beyond the usual coffee stop, with breakfast anytime and bistro lunch and dinner during regular hours.",
+          "categories": [
+            "Bakery"
+          ],
+          "variations": [
+            {
+              "id": "OSE4PCYDTYDMHY2X26QYTSIB",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/81ec00a96ef4260494c3e7a6a8bd22e5af8825ec/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast Anytime",
+      "itemCount": 2,
+      "items": [
+        {
+          "id": "VDAWGS6PXMNIOSUJ2MAISQ7T",
+          "name": "Home Style Tomato Soup",
+          "description": "Rich tomato flavor makes Home Style Tomato Soup a comforting choice when you want a warm, satisfying cup of soup. Enjoy a cup or two cups on their own, or pair your soup with Tomato Grilled Cheese, Chipotle Chicken, or a Monte Cristo for a hearty soup and sandwich meal. Come in for lunch in Logan, Utah, or join us for a relaxed dinner at BubbleBrew Cafe & Bistro. Our full food menu is available throughout regular business hours, including breakfast anytime and brunch favorites, so everyone at the table can choose what they are craving. Complete your visit with a coffee creation or Signature Dirty Soda.",
+          "categories": [
+            "Breakfast Anytime",
+            "Dinner Anytime",
+            "Lunch Anytime"
+          ],
+          "variations": [
+            {
+              "id": "XAULLDS6YRNXLZQNTT4EFSWI",
+              "name": "Cup",
+              "priceUsd": 5.69
+            },
+            {
+              "id": "7OLVZRTVBC5TG4JA567PCGOB",
+              "name": "2 Cups",
+              "priceUsd": 8.29
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d9666c081b872b2be99db4f5af1bc6f545120f3e/original.jpeg"
+        },
+        {
+          "id": "BLQ2OS3HW4PZYZMCGPDD4KDE",
+          "name": "Loaded Potato Corn Chowder",
+          "description": "Spoon into Loaded Potato Corn Chowder for a hearty combination of potatoes and sweet corn, perfect when you are craving a warm, comforting meal. Enjoy a cup on its own or make it part of a soup and sandwich lunch with Tomato Grilled Cheese, Chipotle Chicken, or a Monte Cristo. Choose a cup or two cups to suit your appetite. Join us for lunch or dinner in Logan, Utah, at BubbleBrew Cafe & Bistro, where you can explore our full bistro menu alongside breakfast anytime and brunch favorites. Add a Signature Dirty Soda or coffee creation to complete your visit. Available during regular business hours.",
+          "categories": [
+            "Breakfast Anytime",
+            "Dinner Anytime",
+            "Lunch Anytime"
+          ],
+          "variations": [
+            {
+              "id": "3G5XQT3Y4FMGDOKOHJWNFOHW",
+              "name": "Cup",
+              "priceUsd": 5.69
+            },
+            {
+              "id": "GMS43MCKDUPADK2X5VPIMLXY",
+              "name": "2 Cups",
+              "priceUsd": 8.29
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b06b14aaf4ddd09048b97205cf5e33bcab52a2d8/original.jpeg"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast Sandwiches",
+      "itemCount": 8,
+      "items": [
+        {
+          "id": "XCAQ7W32F4WR6NWLKVANMXFX",
+          "name": "Crustless Quiche",
+          "description": "Baked eggs, melted cheese and green chiles come together in our Crustless Quiche. This savory breakfast favorite fits a morning visit, a relaxed brunch or a breakfast for dinner craving. Find quiche at BubbleBrew Cafe & Bistro in Logan, Utah, where breakfast, lunch and dinner food is available throughout regular open hours. Enjoy it on its own or pair it with a coffee creation or Signature Dirty Soda.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "OCLSRXGRUVB764PO5IR3JNH2",
+              "name": "Regular",
+              "priceUsd": 6.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8d84c6a0a870317e8881ea4713b156f83fcc3e1e/original.jpeg"
+        },
+        {
+          "id": "XXIDZ6CVVUOSX72SUM6PA6EI",
+          "name": "BubbleBrew Signature Sandwich",
+          "description": "Tomato jam, bacon, egg, cheese, and guacamole come together in our signature breakfast sandwich, balancing a sweet tomato accent with a rich, savory filling. Make it your breakfast in Logan, Utah, meet a friend for brunch, or enjoy breakfast for dinner at BubbleBrew Cafe & Bistro. Our breakfast anytime menu is available throughout regular business hours alongside lunch and dinner favorites. Pair the BubbleBrew Signature Sandwich with a coffee creation or one of our Signature Dirty Sodas for a cafe meal worth slowing down to enjoy.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "6QVEGTEYSY7JCUKJY6LJ5JLJ",
+              "name": "Regular",
+              "priceUsd": 11.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2e3760db410468198c7a0af4b5647eaee6a0527b/original.jpeg"
+        },
+        {
+          "id": "AR66OXSG5UNBUALSJI7AKTX5",
+          "name": "Breakfast Burrito",
+          "description": "Egg, cheese and your choice of sausage or bacon are wrapped in a flour tortilla for a savory breakfast burrito. Make it your morning meal, enjoy it for brunch, or choose breakfast for dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Breakfast is available throughout regular open hours alongside our lunch and dinner menu. Add a coffee creation or Signature Dirty Soda to build your own food and drink pairing.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "SU2L5NYO6P4PQOMSZN2AIB2D",
+              "name": "Regular",
+              "priceUsd": 8.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/06adf8dc3aa601803808770297aac4b0f7836791/original.png"
+        },
+        {
+          "id": "QAKXRQD4OSZULF25J5H4UOPR",
+          "name": "Croissant Sandwich",
+          "description": "A flaky croissant holds egg, cheese, and sausage or bacon for a breakfast sandwich with a buttery bite and a satisfying savory filling. Enjoy it with a coffee creation for breakfast in Logan, Utah, or make it your choice for a relaxed brunch at BubbleBrew Cafe & Bistro. Breakfast is available anytime during our regular business hours, so there is no need to miss your morning favorite when you arrive for lunch or dinner. Explore our full bistro menu, pair your sandwich with a Signature Dirty Soda, and settle in for a meal that fits your appetite.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "RH7MBI5MCNEQXAR4X2H6KL6Z",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e1bad48ef71e71152a57b6badca1710a832b3a4a/original.jpeg"
+        },
+        {
+          "id": "2V3N43UHZ25WAY33HO4S4R5Q",
+          "name": "Burrito Supreme",
+          "description": "A flour tortilla is loaded with egg, sausage, bacon, cheese, peppers, and potatoes for a hearty breakfast burrito with plenty in every bite. Burrito Supreme is a satisfying choice for breakfast in Logan, Utah, a savory brunch, or breakfast for dinner at BubbleBrew Cafe & Bistro. Pair it with one of our coffee creations or a Signature Dirty Soda and make it part of a relaxed cafe visit. Our breakfast anytime menu is available throughout regular business hours alongside lunch and dinner favorites, so you can order the food you are craving whenever you stop in.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "ACLCKWJZGMR3RPCDJD75I32F",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/33b0f908ad39d23e9026abcf9cb757412d9b4851/original.jpeg"
+        },
+        {
+          "id": "KAZRIOWEWPQJW622JQOIYBGX",
+          "name": "English Muffin Sandwich",
+          "description": "Egg and cheese on an English muffin make a straightforward, savory breakfast sandwich, with bacon or sausage available as an addition. Order an English Muffin Sandwich for breakfast in Logan, Utah, stop in for brunch, or choose breakfast for dinner at BubbleBrew Cafe & Bistro. Our breakfast menu is available throughout regular open hours alongside lunch and dinner. Add a coffee creation or Signature Dirty Soda for your own food and drink pairing.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "XS7OJA5NPDOCRQRU3MNHWFW7",
+              "name": "Regular",
+              "priceUsd": 7.49
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9ac3fd087e357554c842b71fcc032e8f32a5f36d/original.jpeg"
+        },
+        {
+          "id": "EXJZ25EM4Z77UDSKQVZMLI7E",
+          "name": "Donut Breakfast Sandwich",
+          "description": "A glazed donut holds egg and cheese for a breakfast sandwich that brings sweet and savory together. The sweet donut and savory filling make this a playful alternative to a traditional croissant breakfast sandwich. Join us for breakfast or brunch in Logan, Utah, at BubbleBrew Cafe & Bistro, or enjoy breakfast for dinner. Breakfast anytime is available throughout regular business hours alongside our lunch and dinner menu. Pair your food with a coffee creation or one of our Signature Dirty Sodas.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "23UD2QMCLZ7BQVLYJ2ZM3XZW",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b2e700d856d2732e65e5db0dd5f656f47c4ffd0b/original.jpeg"
+        },
+        {
+          "id": "WHV7IQ6CBQMUJON2L53NUK5T",
+          "name": "Catering Breakfast Burritos",
+          "description": "Breakfast Burritos for your group: egg, cheese, and your choice of sausage OR bacon in a flour tortilla. Choose a package of 10, 15, 20, 25 or 30 burritos. Select one meat and one salsa for the entire package. Each package price includes 10% off the regular item total. Order multiple packages for larger groups. Drinks and extras are separate.",
+          "categories": [
+            "Breakfast Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "P3OO3MTMMKXMD4QEQ5MD7NKC",
+              "name": "10 burritos",
+              "priceUsd": 80.91
+            },
+            {
+              "id": "S4HGUBQSZKHSDXPRQ6QZQKF4",
+              "name": "15 burritos",
+              "priceUsd": 121.37
+            },
+            {
+              "id": "G42OQVALIYRWY2XQIP5345TY",
+              "name": "20 burritos",
+              "priceUsd": 161.82
+            },
+            {
+              "id": "P6J5QBDRDB5NKSFG7E2LLJKW",
+              "name": "25 burritos",
+              "priceUsd": 202.28
+            },
+            {
+              "id": "RLEWWLZCERLNIC3EQRFZ57L4",
+              "name": "30 burritos",
+              "priceUsd": 242.73
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/06adf8dc3aa601803808770297aac4b0f7836791/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Chai",
+      "itemCount": 8,
+      "items": [
+        {
+          "id": "QKHRODSFXXDDIRW24OJ6LAKO",
+          "name": "Brown Sugar Chai",
+          "description": "Brown sugar adds a warm sweetness to chai's familiar spiced tea flavor. Brown Sugar Chai is a comforting drink for those who enjoy a simple sweet accent while keeping the chai character at the center. Brown sugar brings a warm sweetness to chai’s spice for a comforting tea drink. Pair it with breakfast toast or a savory burrito and settle in at BubbleBrew Cafe & Bistro in Logan, Utah. Our chai and coffee creations accompany breakfast anytime, brunch favorites and lunch and dinner food throughout regular business hours.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "A5PUMVCBOWZB3X5SLGYX2IND",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "LWPXTTMF3LIVAJRP7XPTJS2S",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "GPPUSPNQP2WGK3SLYCZSYJ4X",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "SU7SM33XLNOVR5SHYIW5S5VF",
+          "name": "Classic Chai",
+          "description": "Enjoy the familiar spiced tea flavor of Classic Chai, the straightforward starting point for our chai lineup. Choose it when you want the chai character at the center rather than a white chocolate, caramel, honey, or other flavored variation. Choose Classic Chai when you want the familiar tea and spice flavor before exploring our sweeter flavored variations. Enjoy it with breakfast toast, pancakes or a savory sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. Our chai and coffee menu sits alongside breakfast anytime, brunch favorites and lunch and dinner food during regular business hours.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "B7EGX2X3NXJ7KGU3WW5DXK46",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "7TT3DTLKCPYKCBOEWD4MBJLQ",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "WWLVDQK7ZC5UXDITDVZ3XW4F",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "43DWQDHIQRT4Q7UPSNGCTX4F",
+          "name": "Honey Chai",
+          "description": "Honey adds a mellow sweetness to chai's familiar spiced flavor. Honey Chai keeps the tea and spice character at the center while offering a different sweet accent from vanilla, caramel, and our other chai variations. Honey adds a mellow sweet note to the chai spices, creating a comforting tea pairing for breakfast toast or a warm slice of cake. Order Honey Chai at BubbleBrew Cafe & Bistro in Logan, Utah, when you want to explore our tea creations. Breakfast anytime, brunch favorites and bistro lunch and dinner are available throughout regular business hours.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "45DAPTEPUFH3UA5TB3XKM5ZC",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "R2P4LGAPUPQHNU7WN4W26FBH",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "QEPLX2KXRAJQJ7SYCZUESNUY",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "UB6FUKB3IG5QP6NT22J2ZLLH",
+          "name": "Caramel Chai",
+          "description": "Caramel brings a rich, sweet accent to chai's familiar spiced tea flavor. Caramel Chai is a comforting variation for those who enjoy an indulgent twist on a classic chai, with tea spice and caramel sweetness sharing the sip. Caramel adds a rich sweet accent to chai’s spiced tea flavor. Try it alongside French toast sticks or a savory breakfast sandwich for a comforting cafe pairing. Find Caramel Chai at BubbleBrew Cafe & Bistro in Logan, Utah, and explore our tea and coffee creations with breakfast anytime, lunch or dinner throughout regular business hours.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "6Z2TSUODR76HHCM7DM2GYRUP",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "CXUMGSSMAYYCHMI2YWSTAVXE",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "Y3TZMNDLGOW4CSSZ6AU4URTP",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "64U3QKIAP4CVXTFKUCZZK6OS",
+          "name": "White Chocolate Chai",
+          "description": "Chai meets white chocolate for a sweet, rich variation on a familiar spiced tea drink. The white chocolate adds a mellow sweetness to chai's spice character, making this a comforting choice from BubbleBrew's coffee and tea menu. White chocolate adds a mellow sweetness to chai’s spice, creating a rich tea drink for a slow cafe visit. Try it with a warm slice of Cinnamon Crumble Cake or breakfast toast at BubbleBrew Cafe & Bistro in Logan, Utah. Breakfast is served anytime during regular hours, with bistro lunch and dinner choices on the same food menu.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "2ZHD5WYFN4AGXXK5HR2YYCPK",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "FOGRFNAB2FRLXZPLXYMMMMVR",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "M76GIIWUVOQTAPPSN7JKB2JC",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "CJPH6V5OIOE4XRVE4NRTNTYS",
+          "name": "Dirty Chai",
+          "description": "Chai and a shot of espresso bring tea spice and coffee together in a Dirty Chai. Choose hot or iced for a warming cafe drink or a chilled variation. It is a distinctive option when you want both the familiar flavor of chai and the character of espresso. A shot of espresso adds coffee character to chai’s familiar tea spice, with hot or iced options available. Try a Dirty Chai with a breakfast burrito or a savory croissant sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. Our coffee and tea creations complement breakfast anytime, brunch favorites and bistro lunch and dinner during regular hours.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "SYOVLB7NFG7SJPTFA52PBXLZ",
+              "name": "12 Oz",
+              "priceUsd": 5.5
+            },
+            {
+              "id": "GCES2XAUEATQZ47T64HNZ3JV",
+              "name": "16 Oz",
+              "priceUsd": 6.0
+            },
+            {
+              "id": "TDPGF366C5ZMDORSNKPTDUDC",
+              "name": "24 Oz",
+              "priceUsd": 6.5
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "W7SVHUL22CMTTWB4Z43TAEHS",
+          "name": "Vanilla Chai",
+          "description": "Vanilla adds a smooth, sweet accent to chai's familiar spiced flavor. Vanilla Chai is a comforting choice when you want a tea based drink with an easygoing sweetness, whether it is your usual order or a new favorite from BubbleBrew's drink lineup. The smooth vanilla accent makes this a welcoming choice for anyone who enjoys chai’s spiced tea flavor. Pair Vanilla Chai with a breakfast sandwich or a sweet toast at BubbleBrew Cafe & Bistro in Logan, Utah. Take time for brunch or return for a bistro meal, with breakfast anytime, lunch and dinner available throughout regular hours.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "LU2SBNUK54PGJTLWL7WZJSNM",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "DLN34FJLMQYXABU7IGOAIOJB",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "52DPMBCP2VWM2UDVDTHPP4UP",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "2OOMSUXND4FAW5PGSSY374JO",
+          "name": "Seasonal Chai",
+          "description": "Winter Seasonal Chai Choices:\nPeppermint Bark Chai- hot or iced chai with chocolate and peppermint flavoring, cold foam topper with chocolate drizzle and candy can pieces. \nGingerbread Chai- hot or iced chai with gingerbread flavoring, gingerbread cold foam topped with a dash of cinnamon.",
+          "categories": [
+            "Chai"
+          ],
+          "variations": [
+            {
+              "id": "3SZZXVO6YBM52JDI6B2EPLJ7",
+              "name": "12 oz Peppermint Bark Chai",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "MTJTJLPP3LZELYHC7I2CFB5Q",
+              "name": "16 oz Peppermint Bark Chai",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "P4HNOMDQSEQG2HRKHEWE7UNG",
+              "name": "24 oz Peppermint Bark Chai",
+              "priceUsd": 6.25
+            },
+            {
+              "id": "4PQTYKQJCW73FGN5H6SNIDHN",
+              "name": "12 oz Gingerbread Chai",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "3T7YS2M7OE2UTO2T3IJGBNSA",
+              "name": "16 oz Gingerbread Chai",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "PIPSFGXPPBD27E5A4ZAMAPF3",
+              "name": "24 oz Gingerbread Chai",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Classic Hot Chocolate",
+      "itemCount": 2,
+      "items": [
+        {
+          "id": "OP5ZX72KQEM6WOIRFAXSYADC",
+          "name": "Classic Hot Chocolate",
+          "description": "Chocolate and steamed milk are topped with whipped cream for our Classic Hot Chocolate. This warm cafe drink is a comforting alternative to coffee at BubbleBrew Cafe & Bistro in Logan, Utah. Enjoy hot chocolate with a breakfast favorite, a brunch treat or a sweet finish after lunch or dinner. Our coffee creations, Signature Dirty Sodas and full bistro food menu give you plenty of ways to build your own pairing throughout regular open hours.",
+          "categories": [
+            "Classic Hot Chocolate"
+          ],
+          "variations": [
+            {
+              "id": "D2YV3X7GAVMJKMQZCRZXLW7L",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "I7MDXX3LX435TQPZBFFFLQAO",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "5NXQVCRRBGNZS2X2L3PEMI45",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "VPVDFDS4YSSEKY2CAS3YU7HS",
+          "name": "White Hot Chocolate",
+          "description": "White chocolate and steamed milk are topped with whipped cream for our White Hot Chocolate. Choose this warm, sweet cafe drink at BubbleBrew Cafe & Bistro in Logan, Utah, and pair it with breakfast, a brunch favorite or a treat. It also makes a sweet companion to a savory sandwich at lunch or dinner. Breakfast anytime and the full bistro food menu are available throughout regular open hours, alongside coffee creations and Signature Dirty Sodas.",
+          "categories": [
+            "Classic Hot Chocolate"
+          ],
+          "variations": [
+            {
+              "id": "SORFKPTQG35QQT3J4TULDDNU",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "I4NTKE6WAOLFRKFNCT6B4HSV",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "CANBDXVKIBN4DLDGBU72SO3H",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "name": "Coffee Classics",
+      "itemCount": 9,
+      "items": [
+        {
+          "id": "7BMSOKRBWS6GM5W3C6UIH4HZ",
+          "name": "Latte",
+          "description": "Espresso and milk come together in a classic Latte, available hot or iced. Choose a warm, comforting coffee or a chilled cafe favorite and enjoy the balance of espresso flavor and smooth milk. It is a straightforward starting point for exploring BubbleBrew's broader coffee menu. Enjoy the balance of espresso and milk in a classic Latte, served hot or iced to suit your coffee craving. Pair it with a croissant sandwich for breakfast or a slice of Cinnamon Crumble Cake for a sweet cafe break. Find lattes and bistro food at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime, lunch and dinner during regular hours.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "GWCTE2OZXMBQVZZJEXKGOIZK",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "SRJEZEKJL6HDZXXSTE4ABW6F",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "6EUKHYRX4JUNVLQW5CU73JSH",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "B5ZQSAKLD2QDH76ASMH6HMAD",
+          "name": "Caramel Macchiato",
+          "description": "Vanilla, milk, and espresso are finished with a caramel drizzle in our Caramel Macchiato. Available hot or iced, it combines familiar coffee flavor with sweet vanilla and caramel accents for a cafe favorite that fits a morning visit or an afternoon food stop. Vanilla and caramel give this espresso and milk drink a sweet finish, with a caramel drizzle completing the cup. Choose hot or iced and pair it with a breakfast sandwich or sweet cafe treat. Find Caramel Macchiato at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime and a full lunch and dinner food menu during regular hours.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "DENPCWBCBFPCQKLBN2W6PQD3",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "22SHZQYIBFELAGGQAGRAKRYT",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "M2OIPKRHSEHY5KZQM52KVOMR",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "A26XLLCUJ2T546RIJBJQAIHH",
+          "name": "Affogato",
+          "description": "Espresso is poured over vanilla ice cream for a contrast of warm coffee and cold, creamy sweetness. Affogato brings coffee and dessert together in one simple pairing, making it an inviting finish to a meal or an indulgent cafe treat of its own. Warm espresso meets cold vanilla ice cream in a simple coffee dessert with a rich contrast of temperature and texture. Enjoy Affogato as a sweet finish to lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah, or make it the treat at the center of a cafe visit. Coffee creations and breakfast anytime are also available throughout regular business hours.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "6IQRJVMPBKORQZH3CSUQWSPD",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "G7DMGP2XBNSICWSOKCDBYWA7",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "4THBWVBHKFXXB2F4BTGXZQ3G",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "K4AQ3HUTGTBA3EUGADEC6LOF",
+          "name": "Mocha",
+          "description": "Espresso, chocolate, and milk make a classic Mocha, topped with whipped cream. Choose hot or iced for a comforting warm coffee or a chilled chocolate coffee drink. The chocolate brings sweetness while espresso keeps the coffee flavor at the center. Choose a hot Mocha for a warming chocolate coffee or an iced Mocha for a chilled variation, both finished with whipped cream. Pair yours with a savory breakfast burrito or a sweet toast. Visit BubbleBrew Cafe & Bistro in Logan, Utah, for espresso drinks and breakfast anytime, with lunch and dinner food also available throughout regular hours.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "BVMBFEJATB37ASEVQCAMKFMQ",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "HUHKQA5ZSIXD5AFSG753UCBZ",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "R5AQ2GR7UCIPT62GNAU3PVBA",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "RX5I3SIM7IZ6UX6X4CAZILQI",
+          "name": "Cold Brew",
+          "description": "Slow steeped cold brew coffee is served iced for a refreshing coffee order that puts the brew itself at the center. Choose Cold Brew when you want a chilled coffee without the blended texture of a Freeze or the milk based style of a latte. Available iced only. Slow steeping gives this iced coffee its distinctive brewed character, without the blended texture of our Freeze drinks. Enjoy Cold Brew with a savory breakfast burrito or bistro sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. Served iced only, it is available throughout regular hours alongside breakfast anytime, lunch and dinner.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "SIUADV5GKBY44S6Y5R4AR42R",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "XCXG2EF6LMA53LUJRE6YOET6",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "5O3NBIZKVQRGQP6ZZKDX2DDN",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "5WSWIRZYABJDKZ7EUYH7P4J5",
+          "name": "Flat White",
+          "description": "Espresso, steamed milk, and fine microfoam come together in a hot Flat White. Enjoy the coffee flavor with a smooth milk texture and a delicate foam finish. Flat White is served hot only, making it a focused choice for a warm espresso drink. Fine microfoam gives a hot Flat White its smooth texture, with espresso and steamed milk sharing the sip. Pair this traditional cafe coffee with avocado toast or a breakfast sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. Served hot only, it is available during regular business hours alongside breakfast anytime and our lunch and dinner food.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "IAMI2EULVMJG5GIKMUC6FHSI",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "6RFXEP6QKPABNH4IN62DIQ3V",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "LKTOHVE4T7RD236UYYFQ75ON",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "BGQ2D3J2ESWCO4TLYIK2JDAO",
+          "name": "White Mocha",
+          "description": "Espresso, white chocolate, and milk come together in a smooth, sweet White Mocha, finished with whipped cream. Choose hot or iced to suit your coffee craving. White chocolate softens the espresso's bold flavor for an indulgent coffee creation that works with a sweet breakfast or a savory bistro meal. White chocolate and espresso make a sweet coffee pairing for a buttery croissant sandwich or German pancakes. Order your White Mocha hot or iced at BubbleBrew Cafe & Bistro in Logan, Utah, and enjoy a coffee break with food worth staying for. Breakfast is available anytime during regular hours alongside our lunch and dinner menu.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "JDTJSGZPF7RYQR27VQ2J53PC",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "7TTHWGXWSR7R5SHLRQTI7VVW",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "Z7ICPOAXLY4NLR2FHCOZW6KK",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "TUG77FMEGOX3ECWFZCJMO47C",
+          "name": "Americano",
+          "description": "Espresso and water make a straightforward Americano, available hot or iced. Enjoy a warm coffee or a refreshing chilled variation with the espresso flavor at the center, without the milk based style of a latte or cappuccino. Water opens up the espresso flavor in a straightforward coffee, served hot or iced. Enjoy an Americano with a savory breakfast sandwich or pair it with a cookie after your meal at BubbleBrew Cafe & Bistro in Logan, Utah. Find espresso drinks and bistro food throughout regular hours, with breakfast anytime alongside lunch and dinner choices.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "MLJBDWNG5DH6GJOJNOCO6LN4",
+              "name": "12 Oz",
+              "priceUsd": 4.25
+            },
+            {
+              "id": "5M2GLAWBDZ7SJKCH6QCQJQAV",
+              "name": "16 Oz",
+              "priceUsd": 4.75
+            },
+            {
+              "id": "V6343ABUHI2KOPUBRKZ7X564",
+              "name": "24 Oz",
+              "priceUsd": 5.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "FFCWPRJH7E3SDUPMS4WHPBEC",
+          "name": "Cappuccino",
+          "description": "Espresso, steamed milk, and milk foam make a classic hot Cappuccino. Enjoy a warm coffee with a distinctive foam finish and espresso flavor at its center. Served hot only, it is an inviting choice when you want to linger over a traditional cafe drink. Milk foam gives this hot espresso drink its familiar cafe finish, with steamed milk rounding out the coffee flavor. Enjoy a Cappuccino with a buttery croissant sandwich or a sweet breakfast toast at BubbleBrew Cafe & Bistro in Logan, Utah. Served hot only, it is available during regular hours alongside breakfast anytime and bistro lunch and dinner.",
+          "categories": [
+            "Coffee Classics"
+          ],
+          "variations": [
+            {
+              "id": "XVZ2SQPPFEEROXISUKLVW4JH",
+              "name": "12 Oz",
+              "priceUsd": 4.25
+            },
+            {
+              "id": "RG4K32X7H4AZKWUWFOKLLNW6",
+              "name": "16 Oz",
+              "priceUsd": 4.75
+            },
+            {
+              "id": "MSBQ67UXISZN24Q2RVKVT4JI",
+              "name": "24 Oz",
+              "priceUsd": 5.25
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "name": "Dirty Sodas",
+      "itemCount": 2,
+      "items": [
+        {
+          "id": "HISBWE7VMTEWLWUEDRZZWQZG",
+          "name": "Build Your Own Dirty Soda",
+          "description": "Make your drink your own by choosing a soda base, syrups, fruit, cream, and other available add-ins. Build Your Own Dirty Soda lets you explore a familiar favorite or put together a combination that suits your own taste. Your selected additions determine the finished drink; photos show a serving example. Start with the flavors you love and select the additions that suit your taste; your choices determine the finished drink and price. Explore custom dirty sodas at BubbleBrew Cafe & Bistro in Logan, Utah. Add your creation to a breakfast burrito, a lunch sandwich or a soup combo, with the food menu available throughout regular hours.",
+          "categories": [
+            "Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "XGBA4ZO7HR7IKDVVFLHB4BMC",
+              "name": "12 Oz",
+              "priceUsd": 1.29
+            },
+            {
+              "id": "ZYJGFS6YYHUYXMWKYGLJULYM",
+              "name": "16 Oz",
+              "priceUsd": 1.69
+            },
+            {
+              "id": "INSI6XE4F56EJERHAJJ7JYGU",
+              "name": "24 Oz",
+              "priceUsd": 2.09
+            },
+            {
+              "id": "3UQ2W6PSZPPAC4RLEEGTL5TC",
+              "name": "32 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "N2U7Z76CW6PCCYDRVVNSDZI7",
+              "name": "40 Oz",
+              "priceUsd": 2.79
+            },
+            {
+              "id": "7X72LGXEECNQYLA74L5TENIB",
+              "name": "44 Oz",
+              "priceUsd": 2.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/206b757078ee2fb848d4459e2c841f2d9e939bf5/original.png"
+        },
+        {
+          "id": "ZPVPSLRKLHGENGLZD74OFTJY",
+          "name": "Seasonal Soda",
+          "description": "Winter Seasonal Soda choices:\nFrosty Fizz- cream soda with peppermint and vanilla flavorings\nCranberry Cloud- Ginger Ale or 7up, cranberry juice, fresh lime, topped with cream",
+          "categories": [
+            "Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "N2AWQNPVTBLDRH4WGJSGEY6I",
+              "name": "12  oz Frosty Fizz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "GNL4X6IL3X35OXWT34EMQ2CL",
+              "name": "16 oz Frosty Fizz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "Z3V23AEWTXZD7ERW4Q36SQPR",
+              "name": "24 oz Frosty Fizz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "Y4HY3IS2N6NN36HR4FLYDA7K",
+              "name": "32 oz Frosty Fizz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "W77OW7373VHMDQDHURRJFT4L",
+              "name": "40 oz Frosty Fizz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "OTFNLHCGI254HVOU7FVKF2Q5",
+              "name": "44 oz Frosty Fizz",
+              "priceUsd": 4.69
+            },
+            {
+              "id": "QTCQTFUG6LLJV3JACDDDJRHL",
+              "name": "12 oz Cranberry Cloud",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "LCA4MP7D5RZIODD7PFN5EO6W",
+              "name": "16 oz Cranberry Cloud",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "GRMI2BY2FBBGCWN2U7UFGJ6P",
+              "name": "24 oz Cranberry Cloud",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "HAZKWIBANH42ERBCHOQ55OPJ",
+              "name": "32 oz Cranberry Cloud",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "S2HCBKBSOR65AHO7UZR5ZMBR",
+              "name": "40 oz Cranberry Cloud",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "FUVAO6BD4DWM3H3AM3FYTHJB",
+              "name": "44 oz Cranberry Cloud",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "name": "Espresso",
+      "itemCount": 2,
+      "items": [
+        {
+          "id": "QBNGEAMEMPAMAUBSUQOTRIPW",
+          "name": "Single Espresso",
+          "description": "Enjoy a single espresso served hot or over ice. This is the focused, straightforward choice for those who want espresso itself at the center, without the milk, chocolate, or flavored additions in our other coffee creations. Choose your serving style when ordering. A single espresso is a compact coffee choice for those who want the espresso flavor itself. Choose hot or over ice and enjoy it alongside a croissant sandwich, breakfast toast or a sweet treat. Visit BubbleBrew Cafe & Bistro in Logan, Utah, for espresso and breakfast anytime, or make coffee the finish to your lunch or dinner during regular hours.",
+          "categories": [
+            "Espresso"
+          ],
+          "variations": [
+            {
+              "id": "47FIX2V5W7IAYNUCPNMF2VYI",
+              "name": "",
+              "priceUsd": 2.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "SM4V4JFA6NN5AV22RW3ZWM4V",
+          "name": "Double Espresso",
+          "description": "Enjoy a double espresso served hot or over ice. This straightforward coffee order keeps espresso at the center, without the milk, chocolate, or flavored additions in our other creations. Choose your serving style and enjoy it on its own or alongside food. A double espresso keeps the coffee itself at the center of your order, with hot and iced serving options. Enjoy it alongside a sweet breakfast toast, a croissant sandwich or a cookie. Find espresso drinks at BubbleBrew Cafe & Bistro in Logan, Utah, where breakfast is available anytime during regular hours and the bistro menu also covers lunch and dinner.",
+          "categories": [
+            "Espresso"
+          ],
+          "variations": [
+            {
+              "id": "TWBKXL5VX24GNAD3NEIVQBBL",
+              "name": "",
+              "priceUsd": 2.75
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "name": "Frozen Coffee",
+      "itemCount": 3,
+      "items": [
+        {
+          "id": "IJX52N4VR2Q6WDPDBDRFMGNV",
+          "name": "Caramel Freeze",
+          "description": "Blended coffee and caramel make Caramel Freeze a frosty, sweet coffee drink. The caramel flavor brings a dessert inspired accent, while the blended texture sets it apart from an iced latte or macchiato. Enjoy it as a coffee treat or alongside your meal. Caramel adds a rich sweetness to blended coffee for a frosty cafe drink. Try Caramel Freeze with a savory croissant sandwich or enjoy it as a sweet coffee pairing after lunch. Find blended coffee creations at BubbleBrew Cafe & Bistro in Logan, Utah, where breakfast anytime, brunch favorites and bistro dinner choices are available during regular hours.",
+          "categories": [
+            "Frozen Coffee"
+          ],
+          "variations": [
+            {
+              "id": "6DY577PTERASRON2H522SMEH",
+              "name": "16 Oz",
+              "priceUsd": 5.5
+            },
+            {
+              "id": "QT77UIG3FGM52LVEK2WJIL4V",
+              "name": "24 Oz",
+              "priceUsd": 6.0
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "UAOIUPVBLT3657FIYCAHKIO3",
+          "name": "Coffee Freeze",
+          "description": "Blended coffee gives Coffee Freeze its frosty texture and refreshing cafe flavor. Choose it when you want a blended coffee drink rather than hot coffee or coffee poured over ice. It is the straightforward coffee option alongside our caramel and mocha Freeze variations. Choose Coffee Freeze for a blended coffee with a frosty texture and straightforward coffee flavor. Enjoy it with a buttery croissant sandwich or as a coffee treat alongside a sweet toast. Discover blended coffee at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime, brunch favorites and savory lunch and dinner during regular hours.",
+          "categories": [
+            "Frozen Coffee"
+          ],
+          "variations": [
+            {
+              "id": "2HRRVUCSXK5RMGC45J5SGNPR",
+              "name": "16 Oz",
+              "priceUsd": 5.5
+            },
+            {
+              "id": "KKVJ7ZBITFIIBGHZFN2D4YD5",
+              "name": "24 Oz",
+              "priceUsd": 6.0
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "CHKVHPG66LZW6CNDESS2K7CI",
+          "name": "Mocha Freeze",
+          "description": "Blended coffee and chocolate make Mocha Freeze a frosty, sweet coffee treat. The blended texture gives it a different feel from an iced mocha, making it an inviting choice when you want your coffee with a dessert inspired finish. Chocolate adds a sweet finish to the blended coffee, giving Mocha Freeze a frosty texture for an indulgent coffee break. Pair it with a breakfast croissant or enjoy it as your drink with a bistro sandwich. Discover blended coffee creations at BubbleBrew Cafe & Bistro in Logan, Utah, during regular hours for breakfast anytime, lunch and dinner.",
+          "categories": [
+            "Frozen Coffee"
+          ],
+          "variations": [
+            {
+              "id": "RWELRSQU2QD34A4CIU2M7ITW",
+              "name": "16 Oz",
+              "priceUsd": 5.5
+            },
+            {
+              "id": "DZ4DXWM7NEKECAKHU6B6D7Q3",
+              "name": "24 Oz",
+              "priceUsd": 6.0
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "name": "Ice Cream Sandwiches",
+      "itemCount": 2,
+      "items": [
+        {
+          "id": "AOQ3MTLTO2KOU6A24ZKQROHB",
+          "name": "Donut Ice Cream Sandwich",
+          "description": "A fresh glazed donut holds creamy vanilla ice cream for a sweet treat with a cool center. Donut Ice Cream Sandwich brings a familiar bakery favorite and an ice cream dessert together in one indulgent combination. A glazed donut and vanilla ice cream bring bakery sweetness and a cold creamy center together. Make it a sweet finish to a bistro sandwich meal or a treat of its own at BubbleBrew Cafe & Bistro in Logan, Utah. Enjoy our dessert and coffee choices during regular business hours, alongside breakfast anytime, lunch and dinner.",
+          "categories": [
+            "Ice Cream Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "MQEAXNRFA4EMZDXF6OFAREOJ",
+              "name": "Regular",
+              "priceUsd": 6.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2d3dd0b6021cffb1dace4d1c03f82fc3234470b8/original.jpeg"
+        },
+        {
+          "id": "T3FBZHJEU3YGHEQZGIOI43IM",
+          "name": "Cookie Ice Cream Sandwich",
+          "description": "Vanilla ice cream is tucked between your choice of our homemade cookies for a cold, creamy treat with a cookie bite. The cookie selection shapes the finished sandwich, so choose from the available flavors when ordering. Choose the available homemade cookie flavor you love and enjoy the contrast of cookie texture and cold vanilla ice cream. Make it dessert after a sandwich lunch or share a sweet cafe stop at BubbleBrew Cafe & Bistro in Logan, Utah. Our treats, coffee creations and food menu are available during regular hours, including dinner.",
+          "categories": [
+            "Ice Cream Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "KPVZDIQSYFMYTSHW343EHAIE",
+              "name": "Regular",
+              "priceUsd": 6.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c6e90f7aca239d310ba5ba78ea8f2e042a089e5b/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Lunch Sandwiches",
+      "itemCount": 8,
+      "items": [
+        {
+          "id": "JKKEKNPW32HQQ52XOAXGNNS4",
+          "name": "Chipotle Chicken",
+          "description": "Chipotle chicken, melted cheese, crisp lettuce, chipotle sauce, and hot honey fill a ciabatta roll for a sandwich that balances savory flavor, a little heat, and a sweet finish. Order it on its own, add chips or fruit salad, or find the separate soup combo for a warming sandwich and soup meal. Join us for lunch or dinner in Logan, Utah, at BubbleBrew Cafe & Bistro, or make a savory sandwich part of your brunch. Our full food menu, including breakfast anytime, is available throughout regular business hours. Pair your meal with a coffee creation or one of our Signature Dirty Sodas.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "6BABS6EU7GMX2534ZNRQRCXL",
+              "name": "Sandwich only",
+              "priceUsd": 9.99
+            },
+            {
+              "id": "LLTTSTXOBWZ3TWXSSVORN3G6",
+              "name": "With chips",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "DM6XFVDGIOTVW5ZKLYOCKM6J",
+              "name": "With sweet fruit salad",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "JRMO7NFU4VQ64A6RMD5JJSVI",
+              "name": "With side of fruit",
+              "priceUsd": 11.98
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5d346880c89a93653d7d700a38f5b1d95d22dabb/original.jpeg"
+        },
+        {
+          "id": "FAL6KGOO5YRJHAKNC3SSTOZB",
+          "name": "Turkey Bacon Ranch",
+          "description": "Turkey, bacon, cheese, crisp lettuce, and ranch come together on ciabatta for a satisfying sandwich with a creamy ranch finish. Choose the sandwich on its own or add chips or fruit salad to make it a meal. It is a familiar flavor combination with plenty of savory appeal. Join us for lunch or dinner in Logan, Utah, at BubbleBrew Cafe & Bistro, or make a savory sandwich part of your brunch. Our full food menu, including breakfast anytime, is available throughout regular business hours. Pair your meal with a coffee creation or one of our Signature Dirty Sodas.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "QP4IPJFPVTS3W4WF6OCQIDHU",
+              "name": "Sandwich only",
+              "priceUsd": 9.99
+            },
+            {
+              "id": "VVE2BCZ7IWPZ3WYZ3I636GTB",
+              "name": "With chips",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "VVXHHE4EDEAXJHDVMFUVOOXJ",
+              "name": "With fruit salad",
+              "priceUsd": 11.98
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4232774d7e3d4925765409f2bad3ad46c94f933a/original.png"
+        },
+        {
+          "id": "YJ66IJ2TQODHMSOWAZ6CHAIR",
+          "name": "Sweet & Savory Turkey",
+          "description": "Sliced apple brings a crisp, sweet contrast to turkey and cheese, with garlic aioli and hot honey on ciabatta. Sweet & Savory Turkey combines fruit, savory filling, and a touch of heat for a sandwich that stands out from an ordinary turkey order. Add chips or fruit salad if you would like a side. Join us for lunch or dinner in Logan, Utah, at BubbleBrew Cafe & Bistro, or make a savory sandwich part of your brunch. Our full food menu, including breakfast anytime, is available throughout regular business hours. Pair your meal with a coffee creation or one of our Signature Dirty Sodas.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "HBA2E4LHRMEF64O5WJS3UTXH",
+              "name": "Sandwich only",
+              "priceUsd": 9.99
+            },
+            {
+              "id": "US74TMYA7EQ2GYAX3KYF7DPC",
+              "name": "With chips",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "2MILFGPDD67RNJZTMAR2PHUS",
+              "name": "With fruit salad",
+              "priceUsd": 11.98
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fd42ea4ac744bb669cec6bf67c5ca947011ebb52/original.png"
+        },
+        {
+          "id": "KHRGT5FG76H73Q5EANVKXWYB",
+          "name": "BubbleBrew Club",
+          "description": "Turkey, bacon, cheese, tomato jam, and guacamole are tucked into a flaky croissant for a club sandwich with a distinctive sweet and savory twist. The buttery croissant, creamy guacamole, and tomato jam bring contrast to the turkey and bacon. Enjoy the sandwich on its own or add chips or fruit salad. Join us for lunch or dinner in Logan, Utah, at BubbleBrew Cafe & Bistro, or make a savory sandwich part of your brunch. Our full food menu, including breakfast anytime, is available throughout regular business hours. Pair your meal with a coffee creation or one of our Signature Dirty Sodas.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "WMHMP44TW2Z2YG7LOXXWH6OU",
+              "name": "Sandwich only",
+              "priceUsd": 9.99
+            },
+            {
+              "id": "B7LIHDLIZCM6XE5ZXTJBCKDR",
+              "name": "With chips",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "LSV5AQ2G7UQL5IEIMVJUODFS",
+              "name": "With fruit salad",
+              "priceUsd": 11.98
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f620a2e5be1e089a455308a0f48f06628bcf2151/original.png"
+        },
+        {
+          "id": "JYQDZXU55IGEUS3T2MXDXEFG",
+          "name": "Chicken Pesto",
+          "description": "Chicken, tomato, feta, and pesto fill a ciabatta roll, finished with a balsamic drizzle. Chicken Pesto layers savory chicken and herb flavor with tangy cheese and a sweet, sharp balsamic accent. Choose the sandwich on its own or add chips or fruit salad for a fuller meal. Join us for lunch or dinner in Logan, Utah, at BubbleBrew Cafe & Bistro, or make a savory sandwich part of your brunch. Our full food menu, including breakfast anytime, is available throughout regular business hours. Pair your meal with a coffee creation or one of our Signature Dirty Sodas.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "I32BSXWTJPMDXLOOYHJGHJU7",
+              "name": "Sandwich only",
+              "priceUsd": 9.99
+            },
+            {
+              "id": "WSAICDSZRAVRVV3TKC2VXV46",
+              "name": "With chips",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "6AWELTBYUZTQPQIOASZCSEEU",
+              "name": "With sweet fruit salad",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "MBQRVUB4SNBF4GTWKEWYGVKP",
+              "name": "With side of fruit",
+              "priceUsd": 11.98
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a513e73e9ea5961841354d6eb23d40fd75e2a71e/original.png"
+        },
+        {
+          "id": "DP57DQK6LE3DKWBICBX42USD",
+          "name": "Bubbles Warm PB&J",
+          "description": "Warm toasted sourdough surrounds peanut butter, jam, and marshmallow fluff for a sweet, comforting twist on a familiar favorite. Bubbles Warm PB&J brings together a crisp toasted bite and a soft, gooey filling. Enjoy it on its own or add chips or fruit salad to make it a meal. Looking for a casual lunch in Logan, Utah, a sweet brunch sandwich, or something different for dinner? Find it at BubbleBrew Cafe & Bistro, where breakfast, lunch, and dinner favorites are available throughout regular business hours. Pair your sandwich with a coffee creation or one of our Signature Dirty Sodas.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "7A3P6NLONEN7XHK4I4V23HMB",
+              "name": "Sandwich only",
+              "priceUsd": 9.99
+            },
+            {
+              "id": "YZSXAVDGXLJB7AJCIPWCBC6U",
+              "name": "With chips",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "KSIZWOQPVEGRRJSYPCJODSZY",
+              "name": "With fruit salad",
+              "priceUsd": 11.98
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6dde0603fffca2349a20dae656af84039f16a2f9/original.png"
+        },
+        {
+          "id": "QVRPPENW25BIZAFIRGI5Q7MA",
+          "name": "Tomato Grilled Cheese",
+          "description": "Golden toasted sourdough, melty cheese, tomato, basil, and a touch of honey make this a comforting sandwich with a sweet and savory finish. Enjoy Tomato Grilled Cheese on its own, add chips or fruit salad, or choose our soup and sandwich combo for an especially cozy meal. It is an inviting choice for lunch in Logan, Utah, or an easygoing dinner at BubbleBrew Cafe & Bistro. Our food menu is available throughout regular business hours, so you can enjoy your favorite sandwich alongside breakfast and brunch favorites any time we are open. Complete your visit with coffee or a Signature Dirty Soda.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "HIF3EB6IMKQ2QBBOLPNSPZF3",
+              "name": "Sandwich only",
+              "priceUsd": 9.99
+            },
+            {
+              "id": "NQC5DX4XM4G5URG4WNODEYSP",
+              "name": "With chips",
+              "priceUsd": 11.98
+            },
+            {
+              "id": "SPMGIB3EFS4CT4WM7V62X6WJ",
+              "name": "With fruit salad",
+              "priceUsd": 11.98
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a4678b69887c9fb985a3a0f88be5ecaee416e44f/original.png"
+        },
+        {
+          "id": "MKACPW34UEYSD3YDS7IK3OWI",
+          "name": "Monte Cristo",
+          "description": "Ham, turkey, and cheese meet French toast in a sandwich that brings sweet and savory together in every bite. Served with jelly, our Monte Cristo is a hearty choice when you want more than an ordinary sandwich. Make it your brunch centerpiece, stop in for lunch in Logan, Utah, or join us for dinner at BubbleBrew Cafe & Bistro. You can also find a separate Monte Cristo and soup combo on our menu for a comforting sandwich and soup pairing. Breakfast, lunch, and dinner favorites are available throughout our regular business hours. Pair your meal with a coffee creation or Signature Dirty Soda.",
+          "categories": [
+            "Lunch Sandwiches"
+          ],
+          "variations": [
+            {
+              "id": "TWDKH6RB3LMJLDBEFH2JNSW5",
+              "name": "Sandwich Only",
+              "priceUsd": 11.99
+            },
+            {
+              "id": "DEJKHIKW47IHXJV4IR4HJIZZ",
+              "name": "With side of fruit",
+              "priceUsd": 13.99
+            },
+            {
+              "id": "O3VYI4GGGVDXFACYPKUL4SKQ",
+              "name": "With sweet fruit salad",
+              "priceUsd": 13.99
+            },
+            {
+              "id": "QU7ZAHAHYZYQRZVRG7MGOMCS",
+              "name": "With chips",
+              "priceUsd": 13.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3b21e3a61fc0f2d53d0029475edfefce291e180f/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Matcha",
+      "itemCount": 9,
+      "items": [
+        {
+          "id": "5IUCIKXSPRJEABBZSHKAJJOF",
+          "name": "White Chocolate Matcha",
+          "description": "White chocolate brings a sweet, rich accent to matcha's green tea flavor. This combination is a smooth introduction to BubbleBrew's flavored matcha lineup and a satisfying choice when you are craving a tea based drink with a dessert inspired twist. The rich white chocolate sweetness softens matcha’s green tea character for a comforting flavored matcha. Enjoy it alongside a savory croissant sandwich or sweet breakfast toast at BubbleBrew Cafe & Bistro in Logan, Utah. Explore our matcha and coffee creations while visiting for brunch, lunch or dinner during regular business hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "B56CAKM3UJ25TDHF6SJUQLDP",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "JBJYWEPP7NTNLMDLBCGKF5AC",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "Y5N6Q4OOCKJ5XUUZT4HVDEPZ",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "WRVJGXZS252LT4CJY3BBQGMH",
+          "name": "Brown Sugar Matcha",
+          "description": "Brown sugar and cinnamon bring a warm, sweet spice accent to matcha's green tea flavor. Brown Sugar Matcha offers a bakery inspired direction within our matcha lineup, distinct from the fruit and white chocolate combinations. Brown sugar and cinnamon add a warm sweet spice accent to matcha’s green tea flavor. Enjoy it with a yogurt parfait or a savory breakfast croissant at BubbleBrew Cafe & Bistro in Logan, Utah. Explore this bakery inspired matcha alongside our coffee creations and full food menu, with breakfast anytime, lunch and dinner during regular hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "5BQBPJXTJWQUPYOXHXTVSN6F",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "MO5FMYE7KUSRQFZ2NIUQ5DEG",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "LMWLVNOJPMMLBSVY5MXD4BDS",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "L577AQNU2TVHDYB5L3IQWOYE",
+          "name": "Traditional Matcha",
+          "description": "Explore matcha's distinctive green tea flavor with Traditional Matcha. This is the straightforward choice in our matcha lineup when you want the tea character at the center rather than one of our white chocolate, fruit, or other flavored combinations. Choose Traditional Matcha to explore the tea flavor before trying one of our fruit or white chocolate variations. Its straightforward character makes it a natural companion to avocado toast or a savory breakfast sandwich. Find matcha and cafe food at BubbleBrew Cafe & Bistro in Logan, Utah, during regular breakfast, lunch and dinner hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "UXWRKHWUN5UCUIZRGZH7PFA6",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "KOAWG3K54IDDMDNBKT372S4Q",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "MXDX5TO5ZSCJ4PTIIESUOEET",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "KLLVKKOKOHE3LGQNTA2RBNM3",
+          "name": "Lavender Matcha",
+          "description": "Lavender and vanilla add a floral, sweet accent to matcha's green tea flavor. Lavender Matcha is a distinctive choice from our tea lineup when you want something different from a fruit flavored drink or a classic coffee. Floral lavender and sweet vanilla bring a distinctive accent to matcha’s green tea flavor. Pair it with a yogurt parfait or a savory toast for a relaxed brunch at BubbleBrew Cafe & Bistro in Logan, Utah. Our matcha menu offers another direction beyond coffee, with breakfast anytime and lunch and dinner food available during regular hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "XMO7Z7BWMDZ45PWTG6YU222G",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "BXNZ2QJOGNDGROU7D5OYFZHI",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "QCSRW6PF3IJHCUSUXWMU7I27",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "CN47OR2YMQ3OJZ53CHJUI3VD",
+          "name": "Honey Matcha",
+          "description": "Honey and vanilla add a mellow sweetness to matcha's distinctive green tea flavor. Honey Matcha is a simple, comforting combination for those who enjoy a flavored tea drink without a chocolate or fruit emphasis. Honey and vanilla bring a mellow sweetness to the distinctive matcha flavor. Try this tea drink with a fruit and granola parfait or a savory breakfast sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. Matcha, coffee creations and Signature Dirty Sodas accompany a full bistro menu, with breakfast anytime and food during regular lunch and dinner hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "VYNEJ5S5MRMLG6OEUADEDEV2",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "ZPKONKKEXQMUIHVQ4DFE74UW",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "QXDR46RPCXIBL2HSJRX3NKBR",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "BA25EGSKOV5FSBIBMZLAVF6J",
+          "name": "White Chocolate Raspberry Matcha",
+          "description": "Matcha meets white chocolate and raspberry in a drink that balances green tea character with sweet, fruity flavor. The white chocolate brings a rich sweetness while raspberry adds a bright contrast, making this a distinctive choice from BubbleBrew's matcha menu. Raspberry brings a bright contrast to the white chocolate sweetness, with matcha keeping its distinctive green tea character. Pair this flavored matcha with avocado toast or a yogurt parfait for brunch at BubbleBrew Cafe & Bistro in Logan, Utah. Our cafe also serves savory lunch and dinner food throughout regular business hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "QG6QFCBAPFIXDIHJZM5RVIMW",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "3WRKU6PUTCX2XWQAZZLNIQRS",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "QTRK5PNAIA523TWG4IXWECLO",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "6I6PEVNUKDQ2MA4QK7PTWI6X",
+          "name": "Raspberry Matcha",
+          "description": "Raspberry adds a bright berry accent to matcha's distinctive green tea flavor. This fruit flavored matcha offers a different direction from our sweeter white chocolate combinations, with the tea and raspberry sharing the spotlight. The berry accent gives the matcha a bright fruit finish while keeping the green tea flavor at the center. Pair Raspberry Matcha with avocado toast or a bistro sandwich when you want a tea drink with your meal. Enjoy it at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime, lunch or dinner during regular business hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "ANZZ7SPMJOI7STWWGCA2NHCZ",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "ZFY52SJ6LVSWSP3NP4JXPY73",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "ZIIJBFJZNCOUYUDWTXE3U7NX",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "L7YZH2MCOGJFMU7JCVNRYEJW",
+          "name": "Vanilla Matcha",
+          "description": "Matcha and vanilla make a simple pairing that lets the green tea flavor shine with a soft, sweet accent. Vanilla Matcha is an inviting choice when you want a flavored matcha without a fruit or chocolate twist. Vanilla brings a familiar sweetness while allowing matcha’s green tea flavor to remain at the center. Enjoy this simple flavored matcha with the fruit and granola in our Yogurt Parfait, or make it your drink with a savory lunch. Visit BubbleBrew Cafe & Bistro in Logan, Utah, for matcha, breakfast anytime and bistro food during regular hours.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "OPX54ATUHBXF3U6OWDLM2MFJ",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "QXA46KWDQZZWEM5AXM7VDOND",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "3LQ2D72JUOZ6FCQI34ZBM4W7",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/772aed571792824c7f75451782b749a4788dc27e/original.jpeg"
+        },
+        {
+          "id": "R4BME72RC3A5GMA4JLP4ZEHP",
+          "name": "Strawberry Matcha",
+          "description": "Strawberry and vanilla bring a fruity, sweet twist to matcha's green tea flavor. Strawberry Matcha pairs bright berry notes with a smooth vanilla accent for a colorful choice from BubbleBrew's flavored matcha lineup. Bright strawberry and smooth vanilla add a fruit flavored twist to the matcha tea. Enjoy it with a yogurt parfait or sweet toast, or pair it with a savory sandwich for contrast. Find Strawberry Matcha at BubbleBrew Cafe & Bistro in Logan, Utah, where brunch favorites, breakfast anytime and bistro lunch and dinner share the menu.",
+          "categories": [
+            "Matcha"
+          ],
+          "variations": [
+            {
+              "id": "ZXJ3XGFMXSSVN6WMIYWZ7N2H",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "BDHCJGYKHTBJFC7YL6PNB6NF",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "DOYCTDKBAOPBKAVSFSRDA4TQ",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5131789872f6e4ed7d12b16611772377e21b456b/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Signature Cold Brews",
+      "itemCount": 4,
+      "items": [
+        {
+          "id": "XC63EGS5Y425W4OTZRYERXZF",
+          "name": "Salted Caramel Cream",
+          "description": "Caramel, sea salt, and sweet cream make a rich combination with a sweet and salty finish. Salted Caramel Cream is a specialty coffee creation for anyone who likes a little indulgence in their cafe order, with cream rounding out the caramel flavor. Sweet caramel, sea salt and cream bring a sweet and salty contrast to this specialty coffee creation. Try it with a savory egg sandwich for breakfast or a sweet cake for a cafe treat. Order Salted Caramel Cream at BubbleBrew Cafe & Bistro in Logan, Utah, where coffee, breakfast anytime, lunch and dinner are available during regular hours.",
+          "categories": [
+            "Signature Cold Brews"
+          ],
+          "variations": [
+            {
+              "id": "2R7KGXTMANXRI7VYXOGEDO6K",
+              "name": "16 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "PBW33KAEQ7XZZZGZO55YUJKU",
+              "name": "24 Oz",
+              "priceUsd": 5.75
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "IATJTRVIXBPR6XWDWIOD5F62",
+          "name": "Honeycomb",
+          "description": "Honey, vanilla, and sweet cream create a smooth, sweet combination in Honeycomb. This specialty coffee creation brings a honey accented flavor and an indulgent cream finish to your cafe order, making it an inviting companion to both sweet and savory breakfast favorites. Honey, vanilla and cream give Honeycomb a smooth sweetness for an indulgent coffee pairing. Enjoy it alongside a savory egg sandwich or a warm breakfast toast at BubbleBrew Cafe & Bistro in Logan, Utah. Explore our specialty coffee creations as part of brunch, lunch or a relaxed dinner, with breakfast available anytime during regular business hours.",
+          "categories": [
+            "Signature Cold Brews"
+          ],
+          "variations": [
+            {
+              "id": "GQ44AALGTSEGSOAPOZ7HPTRP",
+              "name": "16 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "PKVDW6CZ3PIMSF65RHIHK2OR",
+              "name": "24 Oz",
+              "priceUsd": 5.75
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "I3ZHCWUX5OFFXGNQLWIQWIEU",
+          "name": "The Bubbling Brew",
+          "description": "Brown sugar, vanilla, and sweet cream make The Bubbling Brew a rich, comforting creation from our specialty coffee lineup. Warm sugar flavors meet smooth vanilla and cream for an indulgent alternative to a plain coffee order. Brown sugar and vanilla bring a warm sweetness, with sweet cream adding a rich finish to this specialty coffee creation. Try The Bubbling Brew with a Burrito Supreme or a buttery breakfast croissant at BubbleBrew Cafe & Bistro in Logan, Utah. Our coffee menu sits alongside breakfast anytime, lunch and dinner offerings during regular hours.",
+          "categories": [
+            "Signature Cold Brews"
+          ],
+          "variations": [
+            {
+              "id": "543UWUVIVVZFSGJGKKIAAGRW",
+              "name": "16 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "MXB37MY6QFQ6WXSB3BJKD4HP",
+              "name": "24 Oz",
+              "priceUsd": 5.75
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "S44T7E255US4QGYJY7MEDS3Y",
+          "name": "Campfire",
+          "description": "Mocha, marshmallow, and cold foam bring a sweet, campfire inspired combination to this specialty coffee creation. Chocolate coffee flavor meets a marshmallow accent and a foam finish for an indulgent drink that pairs naturally with a sweet breakfast or treat. Marshmallow sweetness, mocha and cold foam create a dessert inspired coffee pairing. Try Campfire with a savory egg sandwich or a cookie for a cafe treat at BubbleBrew Cafe & Bistro in Logan, Utah. Our specialty coffee menu complements breakfast anytime, brunch food and bistro lunch and dinner, all available throughout regular business hours.",
+          "categories": [
+            "Signature Cold Brews"
+          ],
+          "variations": [
+            {
+              "id": "WECDD2IRQ6LL7CLMKNOFWXCW",
+              "name": "16 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "2VQQ5QDBAEW6IZIKYWYUN46E",
+              "name": "24 Oz",
+              "priceUsd": 5.75
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fbdb9b50a217df883f72182dc8954b08f44bf152/original.jpeg"
+        }
+      ]
+    },
+    {
+      "name": "Signature Dirty Sodas",
+      "itemCount": 18,
+      "items": [
+        {
+          "id": "HQIPT4T3X3KYZXKCU2VRD2LP",
+          "name": "Polygamy Punch",
+          "description": "Blackberry and raspberry add a berry twist to sparkling 7UP, with vanilla and coconut rounding out the flavor. Polygamy Punch is a fruity Signature Dirty Soda that combines sweet berry notes with a tropical accent. Blackberry and raspberry bring layers of berry flavor, with vanilla and coconut adding a sweeter finish to the sparkling base. Enjoy Polygamy Punch with avocado toast for brunch or a savory sandwich for lunch at BubbleBrew Cafe & Bistro in Logan, Utah. Our Signature Dirty Sodas and full food menu are available throughout regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "JSAQ6D2GGYX5B67SSGVYSPAD",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "KUMJWWLRQBV2OXFED5OLSJYQ",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "TUEJIIVKJYHDOF3UO23J3UHO",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "SJI3Q6MQTD5HD35AJ25T34A2",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "WLODER4ZB74PEN6LZ7QFCYKS",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "5PASSAQXWKD5MGMVMNC5SSFV",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/62c057352ab7648b9be2153cce2b4cd2bae1922c/original.png"
+        },
+        {
+          "id": "6KW2FMYAF45J6BDWP4SGA5LE",
+          "name": "Kiss Me On Block A",
+          "description": "Guava, strawberry, and passion fruit bring a tropical fruit medley to 7UP, with vanilla and coconut cream creating a smooth finish. Kiss Me on Block A is a colorful Signature Dirty Soda with bright fruit flavor and a creamy coconut twist. Guava and passion fruit bring a tropical character, strawberry adds a familiar berry note, and coconut cream rounds out the sparkling sip. Try this Signature Dirty Soda with a Turkey Bacon Ranch sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. Our cafe serves food throughout regular hours, from breakfast anytime to lunch and dinner.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "HD64NGDZSNJ3HKZAANGQ74H3",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "QRZBWTX3B5K5FXLMKVCZUB3G",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "JAG3S27HKWFOH3MKMPQPXCXJ",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "BP4E3JPNLGQEOND35R3VN7JQ",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "SBN527K4KX6BGO3XFZU3Q5WU",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "4BI6JY2VFUZTM6HUNZMXFBM3",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/efd1a2861a8a837643462ad03e4e0edf59061ffc/original.png"
+        },
+        {
+          "id": "QPKVOWWLGQMAC4QRML25E752",
+          "name": "Nunnery Pool Plunge",
+          "description": "Dr Pepper is mixed with vanilla, grenadine, and heavy cream for a sweet, creamy Signature Dirty Soda. Nunnery Pool Plunge layers a fruit flavored accent over the soda's familiar spiced taste, with cream bringing everything together. Vanilla, grenadine and cream create a sweet finish around the familiar Dr Pepper flavor, making this a distinctive creamy dirty soda. Pair it with Tomato Grilled Cheese or another bistro favorite at BubbleBrew Cafe & Bistro in Logan, Utah. Visit for lunch, join us for dinner or choose breakfast anytime during regular business hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "HISZVOXWGNKSXLLGY7YP3HAA",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "EOKGPXTFO3QSBT2SVAECDD55",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "S45AMLHLU27DULAVK6JIBVFL",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "B7EPP7PDQEFDQZ4RWU4PWQTZ",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "HG5WYTP6MMPWKOMVNT5GQ33C",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "7YEMVLZEPJYRKB7DMTJ7LHQW",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/83c576e1a2f69a3d9d976fe56813de423004fe75/original.jpeg"
+        },
+        {
+          "id": "23BCZEGVRKAQA47BEGMEBEHJ",
+          "name": "Jcee3",
+          "description": "Fruit punch, passion fruit, and mango come together with vanilla in Jcee3. This fruit forward BubbleBrew creation combines tropical flavors and a sweet vanilla accent for a refreshing alternative when you want to explore our Signature Dirty Soda menu beyond the usual soda bases. Passion fruit and mango make Jcee3 a tropical choice for a drink break or a flavorful addition to lunch. The fruit punch base offers a different direction from our cola and lemon lime soda combinations. Find it at BubbleBrew Cafe & Bistro in Logan, Utah, and pair it with savory food from our breakfast anytime, lunch and dinner menu.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "6TR7OOXK5UPAGNVOUTOZCBEG",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "3ZL2KP2WK26IZHFBA5XMRVRO",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "CTHNC4CIPYMVGF3ITSSHRONP",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "OL2O54P3NFXH4DG5YNLXZDYB",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "LGDOV7EKUAHG6A2ZXCFY45GM",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "ZIS77TC2IR5C3YZPOXKMU4DA",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/25f5ac79a42e809ff7dfa44f27cf9912dc727ca8/original.png"
+        },
+        {
+          "id": "UOXAWRM6MLIQAK5V2ISX43QQ",
+          "name": "Old Main",
+          "description": "An energy drink base meets fresh lime, fresh lemon, and citric acid for a bright, tart drink with a citrus finish. Old Main is a refreshing choice from BubbleBrew's specialty drink lineup when you are craving a sharper citrus flavor rather than a creamy soda. Lemon and lime keep this specialty energy drink bright and tart, with citric acid adding another citrus accent. Choose Old Main when you want a fruit and citrus drink alongside a savory sandwich. Find it at BubbleBrew Cafe & Bistro in Logan, Utah, where breakfast anytime, lunch and dinner choices are available during regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "F4MOW3MPLPUBQ6JRJMLYGZFU",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "ZYXVHIFCUQVEKHV3LFLNBBF2",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "SB6GMIZJYB4DDCLUMWLEZ32K",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "KFRQKVV57U3FRYPXURWRNKFL",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "JPXMBO7NF2WDZUY5WAY7IYQS",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "QIDSQDWGBPAKZHL572OW2XSI",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4810622b4ae2eb81d8e0803e5e457dcce82a957d/original.png"
+        },
+        {
+          "id": "NP6GNQRT3ZSHYEQDBLIHTTCY",
+          "name": "Frickin Heck",
+          "description": "Dr Pepper meets coconut, vanilla, and coconut cream in a rich, creamy Signature Dirty Soda. Frickin Heck balances the familiar spiced soda flavor with a tropical coconut twist and a smooth vanilla finish. Choose Frickin Heck for a coconut and vanilla take on a Dr Pepper dirty soda, with cream bringing a smooth finish to the familiar spiced cola flavor. Enjoy it at BubbleBrew Cafe & Bistro in Logan, Utah, alongside a Monte Cristo or your favorite lunch sandwich. Food and Signature Dirty Sodas are available throughout regular business hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "I4P7HCRZ74Q67GDJZK2BF7WP",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "PVFEQ6VNXDOPQFX5ZZX22KYT",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "PCW4ZIBHIAOFOLABL6PLDQZQ",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "JCQ5HJKOI6ACPRX4ECG2J7BO",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "2LETZAKJBUQM6KTRFXAJDVO5",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "67O4LFUH6S5MGB7G6IDXYA2C",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/206b757078ee2fb848d4459e2c841f2d9e939bf5/original.png"
+        },
+        {
+          "id": "55TND3WTXB3YEVZJDTSVWJ2E",
+          "name": "Ice Blocking",
+          "description": "Blueberry and blue raspberry bring a berry forward twist to 7UP, with vanilla and sweet cream rounding out the sip. Ice Blocking is a sparkling, creamy Signature Dirty Soda that makes a refreshing companion to savory bistro food. Blueberry and blue raspberry give this soda a bright berry character, while the vanilla and sweet cream bring a softer finish. Make Ice Blocking your drink with a warm pretzel or a bistro sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. Visit for a dirty soda, stay for lunch or dinner, and enjoy breakfast anytime during regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "HLZB53FPYJDGQUYF2NSVNJIE",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "3LPVPBBTELSP5GN4UKT7H2W7",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "CBEX2BBUSVDLJKZZZDRX6M7C",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "YVOVTPMO23JBBQV3K32NE5KP",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "VGX5YPGRL24MENVXDDUOVIHA",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "LUPC3GH5F3KLKBJXSQQ7IJFQ",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/818701a70ffb325ede24843b466edf0a67930a8e/original.png"
+        },
+        {
+          "id": "7FGO5QFS4HVWAXDZZZNHAGH3",
+          "name": "St. Ann'S Retreat",
+          "description": "Canada Dry is mixed with grenadine and vanilla for a sweet, sparkling drink with a familiar ginger ale base. Add the optional heavy cream if you prefer a creamy finish. St. Ann's Retreat lets you enjoy the combination with or without that extra touch of cream. Keep the ginger ale and grenadine combination sparkling and straightforward, or select the optional heavy cream for a richer sip. The cream is an addition you choose, rather than part of every serving. Enjoy St. Ann’s Retreat at BubbleBrew Cafe & Bistro in Logan, Utah, with a savory lunch, an anytime breakfast or a relaxed dinner.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "IXCGUCKLLYLQMFKFYWBK53FN",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "H3MRBEB7L46RNZQ5LPKOMGFT",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "QZSF74JY3STK4VG7E7HUMW4D",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "PHXBQL5NXQRSWQ5TS5X2DCDT",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "IVFMRLGTZWCFBH7IX6DJKIID",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "GQBJBU5F6KRPE5YA7WTTPXPQ",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/caf99a26eccf5d010f5aae475d5fc1a49909dc1e/original.png"
+        },
+        {
+          "id": "S4EQZU62U37QGJ2SDUQETXFQ",
+          "name": "Aspen'S Fav",
+          "description": "Red cream soda gets a bright cherry and vanilla twist, finished with fresh lime for a sweet, citrusy sip. Aspen’s Fav is one of BubbleBrew’s Signature Dirty Sodas, bringing together a creamy tasting soda base, fruit flavor, and a refreshing lime finish. Bring a cherry and vanilla favorite to a savory croissant sandwich or enjoy it with a plate of mini pancakes. Find Aspen’s Fav on the Signature Dirty Soda menu at BubbleBrew Cafe & Bistro in Logan, Utah. Breakfast is served anytime during regular hours, with bistro lunch and dinner choices for your table too.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "Q4O5VAEU4MNVXZ3JEHQFP52O",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "Z53AXL6JPQMFMDIHJZ3BRD4B",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "NYU7HAUUKMF4NSPJBDSTBLQ5",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "O5DA4V3F6DKCPO6GD45BUOJY",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "JIGALHFFRPP6GNXDLLDS2XE7",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "D2DZU555ZKE44PHWRS2BSYR7",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8ba20c6af019df629a7e7e293e47b9cd4496bd08/original.png"
+        },
+        {
+          "id": "Q3MHLHQFRXNMWU2XH7MI3PJR",
+          "name": "The Ry-Att",
+          "description": "Lemonade meets strawberry and freeze dried strawberries in The Ry-Att. Tart citrus and sweet berry flavors make this a refreshing choice from BubbleBrew's specialty drink menu, with a strawberry accent you can see as well as taste. Strawberry pieces add a fruit accent to the lemonade, creating a bright sweet and tart drink for your cafe visit. Choose The Ry-Att alongside a warm pretzel, a breakfast sandwich or a bistro lunch at BubbleBrew Cafe & Bistro in Logan, Utah. Our specialty drinks and food menu are available throughout regular hours, including dinner.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "VE5FK2UR65FEDQJEJVWQHI4U",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "VTAXECV7II73A5SWKDGQTKMU",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "7ZXG4PHINSJBXTN5KVW4LG5Y",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "PIXMGV3SSCM3JNAM3LKCZ674",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "C3SA2IEHS4MKMVUAZQWIYWZT",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "43JGEGRL7TRZLTPLWS26755Q",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c0506357d178026c72d1bd459f1a05f538fa5ebe/original.jpeg"
+        },
+        {
+          "id": "CUVRSYGS264FNHVPT4CRPKHT",
+          "name": "Sunday Best",
+          "description": "Coke is dressed up with strawberry, vanilla, and fresh lime in Sunday Best. Sweet fruit and vanilla meet the familiar cola flavor, while lime adds a bright finish to this Signature Dirty Soda. Strawberry adds a sweet berry note to Coke, vanilla rounds out the flavor, and fresh lime brings a citrus finish. Pair Sunday Best with a Monte Cristo or a breakfast sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. This Signature Dirty Soda is available during regular business hours alongside our breakfast anytime, lunch and dinner offerings.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "BALOPUII7M7V5NT2ALTZSERL",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "U4GH3R36P3BDLKYHIBCGBWVN",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "322HTXGMT74KOOJ2GTLJEIOD",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "XLSIAH64X4ITCD7BVY42GOX7",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "LXBWBWRR4XE7NFPKN3W3TJEV",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "S5AQ3ZIOLUQBAWCKQPX5R3JI",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1b543962296bffc0671ed752cc620fd2f679e0e0/original.png"
+        },
+        {
+          "id": "XSD6272ZAN7KSOXJD272TXWW",
+          "name": "Mollie M",
+          "description": "Diet Coke, heavy cream, and fresh lime make a simple combination with a satisfying contrast: familiar cola flavor, smooth cream, and a bright citrus finish. Mollie M is a Signature Dirty Soda for those who enjoy a creamy cola with a refreshing squeeze of lime. Enjoy the contrast of cola, rich cream and fresh lime in this simple Signature Dirty Soda. The citrus finish pairs naturally with a savory croissant sandwich or a warm breakfast burrito. Order Mollie M at BubbleBrew Cafe & Bistro in Logan, Utah, for a drink stop or a meal; breakfast anytime, lunch and dinner are available during regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "RSWGWD3W752BHKF5TLD7V3CR",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "3J6W3D4KWBAADAOR24H6Z7H3",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "TAZXGWPZKD3G2XR2DFG5SWRU",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "BKKRHCVFNITWVYKB4INMS4AP",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "5IUQZAMDWOOKUW43DCLLTUX5",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "72P62MDYZJWMQT7SWZP4JC4A",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0b90d8424e17851afd5aba5b99cedee712a092cc/original.png"
+        },
+        {
+          "id": "7QSTXWSKKR7P6JSOR27CKEB7",
+          "name": "Cache Crush",
+          "description": "Mountain Dew, Jarritos Mandarin, and Mountain Dew Voltage come together with vanilla in Cache Crush. This Signature Dirty Soda layers bright citrus and fruit flavors with a sweet vanilla finish for a drink with plenty of personality. This citrus and fruit combination makes a lively pairing with a savory breakfast burrito or a Chipotle Chicken sandwich. Try Cache Crush when exploring the Signature Dirty Soda menu at BubbleBrew Cafe & Bistro in Logan, Utah. Stop for a drink or settle in for breakfast anytime, lunch or dinner during our regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "I4F256QYS6GPMKBIW47EDVQU",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "OZ2ZGW3WBCPJJYFXCZ5VAQPG",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "FRROJ5FHQHDNTBBK3CGZJBCY",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "IXMHHKCCEGDJHEGWVJT4AY76",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "TQEBNR7A335XUYV4VTXDZ6WF",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "ZEYBAQ7LXBUZNRSD6KOI3V2Y",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/afe9f5bc965dd87c00fa241b440926090730a75a/original.jpeg"
+        },
+        {
+          "id": "ORWATLUN2JRTI3V2L6ILOSKQ",
+          "name": "The Pioneer",
+          "description": "Root beer, vanilla and butterscotch come together in The Pioneer, a Signature Dirty Soda with a nostalgic, dessert inspired flavor. Root beer and butterscotch give The Pioneer a nostalgic sweetness, with vanilla tying the flavors together. Enjoy this Signature Dirty Soda on its own or with a savory bistro sandwich at BubbleBrew Cafe & Bistro in Logan, Utah. It is a soda creation rather than an ice cream float; floats are listed separately. Available during regular business hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "4SIN4WRXWNPUUS45HX4OB5E2",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "WUEWR6XDBMZAKKCVLRNFTSUB",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "FED3DDDFOPKU63CUVGZGGFVM",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "YEPEH7PDWGGKGPRGRJ5AJTDZ",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "YFTBI3FA2STKBFS2T2YDAUWC",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "PDB4S6HF4PWZFFUTGMJQ5EMT",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/206b757078ee2fb848d4459e2c841f2d9e939bf5/original.png"
+        },
+        {
+          "id": "UGI3GUZR4GCKOE4XVV3JB2ZA",
+          "name": "Bubble Bliss",
+          "description": "Coconut, blue raspberry, and vanilla turn 7UP into a colorful Signature Dirty Soda, finished with golden shimmer. Bubble Bliss brings tropical sweetness and a sparkling finish to your next BubbleBrew visit. For a drink with tropical flavor and an eye catching blue finish, choose Bubble Bliss with your next bistro meal. Coconut and vanilla soften the sparkling fruit flavors without hiding the 7UP character. Enjoy this Signature Dirty Soda at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime, lunch or dinner during regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "54JDZSW73SYHWNDONBNBHKQ2",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "OQMIMJER5PHOUZUS6JA7XDN6",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "3AUEBCZRONJDYG26IV6YHQDX",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "IDN3A4RYUVVOBYEIWOWFDNXR",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "PNAE3XYWZMYTPMVMFY6NDODO",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "RL7IOPVZ2FMRLRE3T34NWN3A",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ebe3d481842cdd87bff402d26537bfedc6a33f39/original.png"
+        },
+        {
+          "id": "YSFPEWC6LEWVWL5R5BVRBFHH",
+          "name": "Mantua Brake Check",
+          "description": "Mountain Dew gets a tropical twist with pineapple, coconut, and peach. Mantua Brake Check combines bright citrus soda with sweet fruit flavors for a lively Signature Dirty Soda that is easy to enjoy alongside a savory sandwich or a sweet breakfast favorite. Pineapple, peach and coconut give this Mountain Dew creation a sunny tropical flavor. It makes a refreshing companion to a savory burrito or soup and sandwich meal. Find Mantua Brake Check among the Signature Dirty Sodas at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime and bistro food available during regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "7WPISA5VCXDZGJBW662YKY3J",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "SCMVKMRGTOWQADLRU7QKAABQ",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "T4P76QFI6LCCNT3QMUYMZLAX",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "YONANDK3HUG6SQPVXFXCATEM",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "E6C7MJIMFJQYAU6JVDEFF3LE",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "RWLRMKZX6TA7W6GAZIHDIN67",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/eca816c191d0bffaee151fe0fd396422e3805d29/original.png"
+        },
+        {
+          "id": "US7D74XLV6AJG5MRLNOMWESN",
+          "name": "The Rm",
+          "description": "Coke Zero gets a fruity raspberry twist and a refreshing finish from fresh lime. The RM is a Signature Dirty Soda that keeps the familiar cola taste at the center while adding a bright berry and citrus combination. Visit BubbleBrew Cafe & Bistro for Signature Dirty Sodas in Logan, Utah. Enjoy your drink on its own or pair it with breakfast anytime, a brunch favorite, a lunch sandwich, or a comforting dinner. Our full food menu is available during regular business hours, so a drink stop can become a meal with friends or family.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "ZJNRSLX67YGPH6N4MN4VGGSS",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "AOVNXUMDR5CUHUVG4NEPVRX7",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "5OFSX2JEO76JGUDW2OAG4VNO",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "DPTXCECLGXFGTBAAJSOM3B4I",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "BXZCXWOW7G6AJZHPF4OORHWO",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "6NMWJW7BERJIUSHE2JRHALHG",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1b7eda274ad7071f14d77fb03186a64d92a0a61c/original.jpeg"
+        },
+        {
+          "id": "ZJEAVCQN4ET3IJ7JFQ5XLM2F",
+          "name": "Blvd. Of Fruity Things",
+          "description": "Peach and raspberry brighten a sparkling 7UP base, while vanilla and half & half bring a smooth, creamy finish. Blvd. of Fruity Things is a fruity Signature Dirty Soda for anyone who likes their refreshment with a little indulgence. Peach and raspberry make this a bright partner for the savory Chicken Pesto sandwich, while the creamy vanilla finish gives it plenty of appeal as a drink on its own. Discover fruit flavored dirty sodas in Logan at BubbleBrew Cafe & Bistro, where breakfast anytime and bistro meals share the menu throughout regular hours.",
+          "categories": [
+            "Signature Dirty Sodas"
+          ],
+          "variations": [
+            {
+              "id": "QZKK4CCS7RGAWCCHY3H65LMI",
+              "name": "12 Oz",
+              "priceUsd": 2.49
+            },
+            {
+              "id": "BXHVCQBJY5J2AK4R5HNSKKWG",
+              "name": "16 Oz",
+              "priceUsd": 2.99
+            },
+            {
+              "id": "B5CIYA2MBV6C7NNOIERT3NJ4",
+              "name": "24 Oz",
+              "priceUsd": 3.49
+            },
+            {
+              "id": "664Z7KSE5T5GGOHU6LAMFQEB",
+              "name": "32 Oz",
+              "priceUsd": 3.99
+            },
+            {
+              "id": "M4PK3OQBGGG6WVGDZBULWYQJ",
+              "name": "40 Oz",
+              "priceUsd": 4.49
+            },
+            {
+              "id": "ZXW5HDYTH7DADHMRO5QNYC7A",
+              "name": "44 Oz",
+              "priceUsd": 4.69
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4ad3a6ac8605d758f73fd7f25039de2c4059563f/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Signature Hot Chocolate",
+      "itemCount": 5,
+      "items": [
+        {
+          "id": "75JLMUMWN5QTP24W2AJDC3XB",
+          "name": "Salted Caramel Hot Chocolate",
+          "description": "Chocolate and caramel come together with sea salt for a hot chocolate that balances sweetness with a savory accent. Salted Caramel Hot Chocolate is an indulgent choice when you want a warming drink with more depth than a classic chocolate flavor. Caramel sweetness and a touch of sea salt give this hot chocolate a sweet and salty finish. Enjoy it with a warm pretzel or a cookie for a comforting cafe pairing. Find specialty hot chocolate at BubbleBrew Cafe & Bistro in Logan, Utah, and explore breakfast anytime, brunch favorites and savory lunch and dinner food during regular hours.",
+          "categories": [
+            "Signature Hot Chocolate"
+          ],
+          "variations": [
+            {
+              "id": "2ISQUGW5BQUYEIAI4U4OHNMF",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "WCIKQ3QGZYDSBP5XHADUIE5Y",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "PHCA7UB6OYKC6GNMXFKTO2K5",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "XLYEZKMFH4U42PKJRXHMQLBH",
+          "name": "White Chocolate Raspberry Hot Chocolate",
+          "description": "White chocolate and raspberry bring a sweet, fruity twist to a comforting hot chocolate. This combination layers a rich white chocolate flavor with a bright berry accent for an indulgent drink when you want something different from your usual coffee order. Choose this warm drink when you are craving white chocolate sweetness with a berry accent. It makes an indulgent partner for French toast sticks or a cookie after your bistro meal. Find flavored hot chocolate at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime, lunch and dinner available throughout regular hours.",
+          "categories": [
+            "Signature Hot Chocolate"
+          ],
+          "variations": [
+            {
+              "id": "UC4KBDNXZOGBAF5CJSCQLD2R",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "C75ICUP7VUEB54YWS434DREM",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "4NYWWXFT6TM4WVJ7K6RCCDRC",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "IYXCULTUG3ECTCCLLGXZ6PYL",
+          "name": "Peanut Butter Cup Hot Chocolate",
+          "description": "Chocolate and peanut butter give this hot chocolate a rich, nutty, dessert inspired flavor. Peanut Butter Cup Hot Chocolate is a comforting alternative when you want that familiar sweet combination in a warm drink rather than a coffee creation. This warm chocolate and peanut butter pairing is made for those who enjoy a rich, nutty drink. Enjoy it with French toast sticks or make it a sweet finish after soup and a sandwich. Find flavored hot chocolate at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime and bistro meals available throughout regular business hours.",
+          "categories": [
+            "Signature Hot Chocolate"
+          ],
+          "variations": [
+            {
+              "id": "QMQMEIHDWL3DDJYWDCXI3TKI",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "YDGPDNDOWGKAIDGAZXEMIE2E",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "6VEF7BVZDNA7OUH3NPA7JNIT",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "VH5N2BDW7GLSPCTGANU62ZYW",
+          "name": "S'Mores Hot Chocolate",
+          "description": "Chocolate and marshmallow bring a campfire inspired flavor to a comforting S’Mores Hot Chocolate. Marshmallow sweetness and chocolate create a familiar campfire inspired flavor in a warm drink. Enjoy S’Mores Hot Chocolate with mini pancakes for a sweet brunch pairing or after a savory sandwich meal. Visit BubbleBrew Cafe & Bistro in Logan, Utah, for specialty hot chocolate and food throughout regular hours, including breakfast anytime and dinner.",
+          "categories": [
+            "Signature Hot Chocolate"
+          ],
+          "variations": [
+            {
+              "id": "4TNCULOCCLRIKAZB7M4EICTK",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "DE5QX6IIQEY4S4YKQWGBTGVB",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "ANIW62XELIYSKY4NUYGJOBMI",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "43OETIT7GYQ4E2O7XJ2RE7S4",
+          "name": "Cookie Butter Hot Chocolate",
+          "description": "Cookie butter and white chocolate give this hot chocolate a sweet, bakery inspired flavor. Enjoy a comforting drink with a cookie flavored twist, a different direction from a classic chocolate drink or an espresso based coffee creation. Cookie butter and white chocolate bring a rich, bakery inspired sweetness to a warming drink. Enjoy it with a savory breakfast sandwich or as a treat after a bistro meal. Find Cookie Butter Hot Chocolate at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime, brunch favorites and lunch and dinner food throughout regular hours.",
+          "categories": [
+            "Signature Hot Chocolate"
+          ],
+          "variations": [
+            {
+              "id": "Z2HQZLV347YUP3JZGX6FO5AF",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "MR4HFDBRT2JPESOMKFY7RJC6",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "TZXI4WUXLFE3EJWFBXBYNZ5T",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "name": "Signature Lattes",
+      "itemCount": 8,
+      "items": [
+        {
+          "id": "M4MTBW5RTT2IXO4S4QPELGAF",
+          "name": "Golden Hour",
+          "description": "Honey, cinnamon, and vanilla bring a warm, sweet flavor to Golden Hour. This specialty coffee creation combines a gentle spice accent with honey and vanilla for an inviting cafe drink that pairs naturally with breakfast and brunch favorites. Honey, cinnamon and vanilla give Golden Hour a warm spice and sweet finish. Make it your specialty coffee with a savory croissant sandwich or enjoy it alongside pancakes for brunch. Find Golden Hour at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime and a full food menu for lunch and dinner during regular business hours.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "C2SRZPLJVJM5PVGWCRHFGMB7",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "26NG37BXY6B5DXJQZFHPUGCH",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "CDCEVL65PP4U6HY3PBDHVV3R",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "C2NR3BSHKIK4WGUGO35T5UUN",
+          "name": "Cloud Nine",
+          "description": "White chocolate and lavender meet vanilla cold foam in Cloud Nine. This specialty coffee creation combines a rich, sweet flavor with a floral accent and a soft foam finish for an indulgent drink with a little extra personality. White chocolate sweetness, floral lavender and vanilla cold foam give Cloud Nine a layered specialty coffee flavor. Pair it with a savory breakfast sandwich or enjoy it as a cafe treat with cake. Find Cloud Nine at BubbleBrew Cafe & Bistro in Logan, Utah, where breakfast anytime and bistro lunch and dinner accompany our coffee creations during regular hours.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "G2FUBFRINEL6OO62MPJQHMIH",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "XSUKJ6KQ7WMWRJ2VPQUVXD6Q",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "YVUU43YVREWFYGCSSA3HKL45",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "BA6FAWXZ334OYD6RQX4ZFT4T",
+          "name": "Peanut Butter Mocha",
+          "description": "Chocolate and peanut butter come together in a dessert inspired mocha with a rich, nutty flavor. Peanut Butter Mocha is an indulgent choice from BubbleBrew's specialty coffee lineup, bringing a familiar sweet pairing to your cafe drink. Chocolate and peanut butter bring a rich, nutty combination to this specialty mocha. Choose it when you want a dessert inspired coffee with your breakfast sandwich or a sweet finish to a bistro visit. Find Peanut Butter Mocha at BubbleBrew Cafe & Bistro in Logan, Utah, alongside breakfast anytime, brunch food, lunch and dinner during regular hours.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "YYPFE4NR6IZE6SW3PVBN5SSG",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "NXZWJHBAYUIGLRLPGFPHR2RZ",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "WHESFTTCSEVITJOD27AGLZZS",
+              "name": "20 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "CVTDELSW3H3AVSSJUICLYFTA",
+          "name": "Midnight Brew",
+          "description": "Mocha, vanilla, and extra espresso give Midnight Brew a bold coffee character with a sweet chocolate and vanilla finish. This specialty creation is a choice for those who want a more espresso forward twist on a familiar mocha. Extra espresso gives Midnight Brew a stronger coffee emphasis, while mocha and vanilla add a sweet finish. Choose it with a breakfast burrito or enjoy it alongside a cookie on a cafe visit. Explore specialty coffee at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime, brunch favorites and bistro lunch and dinner during regular hours.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "CG4HHTMUUXTMSREPZSUNVOFP",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "ZR4LKPJETHUVLAYIRW2J2Q7Q",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "N5YFIPYLJPWUJMSLP3TLGYD4",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "S3OBAO7UWB2OSGTA5ELIAUWY",
+          "name": "Cookie Jar",
+          "description": "Brown sugar, cookie butter, and white chocolate make Cookie Jar a sweet, bakery inspired specialty coffee creation. The combination layers warm sugar and cookie flavors with rich white chocolate for an indulgent drink that can turn an ordinary coffee stop into a treat. Cookie butter, brown sugar and white chocolate make this a sweet, bakery inspired coffee creation. Pair Cookie Jar with a savory egg sandwich for contrast or enjoy it with a cookie for an indulgent cafe break. Find specialty coffee at BubbleBrew Cafe & Bistro in Logan, Utah, with breakfast anytime and lunch and dinner food during regular business hours.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "TUYA6RCW3VUUF5HS3QGSVLNW",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "JX2KDMAF4BDCLSDZ26EPNIDW",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "VWDLNGQ34QDQW7SBDMAN5T7H",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "KW7KYDXMIBUGOESIOB5T4NTY",
+          "name": "The Breadwinner",
+          "description": "Banana, a spoonful of brown sugar, and a dash of cinnamon give The Breadwinner a sweet, bakery inspired flavor. This specialty coffee creation brings together fruit, warm sugar, and spice for a drink that makes a natural companion to breakfast and brunch. Banana, brown sugar and cinnamon give this coffee a banana bread inspired flavor, making it an inviting companion to a savory breakfast sandwich. Discover The Breadwinner at BubbleBrew Cafe & Bistro in Logan, Utah, for a brunch coffee with something different. Enjoy breakfast anytime or explore the lunch and dinner menu during regular hours.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "IPKHJNR3MKUI7TQH5DR2CHRS",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "AZMSTXVDD3P77CKYD3C655GS",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "XUQGCWMGPBHCTO2N6P673UFS",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "GBCG7F46TSAW54SUWOS2RGE7",
+          "name": "Gold Rush",
+          "description": "Brown sugar and vanilla meet sea salt cold foam in Gold Rush. Sweet sugar flavors and a salty foam finish bring contrast to this specialty coffee creation, making it an indulgent choice when you want to explore beyond a classic latte. Sea salt cold foam brings a salty contrast to the brown sugar and vanilla sweetness in Gold Rush. Try this specialty coffee with a breakfast burrito or savory toast, and enjoy the contrast in every sip. Visit BubbleBrew Cafe & Bistro in Logan, Utah, for coffee creations, breakfast anytime and bistro lunch and dinner during regular hours.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "QHSSF7NVTO43WHCEDZAORAV6",
+              "name": "12 Oz",
+              "priceUsd": 5.25
+            },
+            {
+              "id": "3HT5EVV3EATWQUYDI2HHPLJF",
+              "name": "16 Oz",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "G5RBG453D2VJIHLJYKN47SVY",
+              "name": "24 Oz",
+              "priceUsd": 6.25
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        },
+        {
+          "id": "RAPA5NWNDA642FLBHAJWZUWP",
+          "name": "Seasonal Latte",
+          "description": "Winter Seasonal Latte choices:\nSanta's Cookies- hot or iced espresso, gingerbread, cinnamon and cookie butter flavoring, gingerbread cold foam topped with crushed ginger snap cookies.\nCandy Cane White Mocha- hot or iced espresso, white chocolate and peppermint flavoring, peppermint cold foam topped with crushed candy canes.",
+          "categories": [
+            "Signature Lattes"
+          ],
+          "variations": [
+            {
+              "id": "GO3GVAKULPXK6OQZPFN4AWW4",
+              "name": "12 oz Santa's Cookies",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "DXCLHIJCHAP47Q2M6A3F745Z",
+              "name": "16 oz Santa's Cookies",
+              "priceUsd": 6.25
+            },
+            {
+              "id": "H3J2DEK5HUYBJCFZNQSVYWWS",
+              "name": "24 oz Santa's Cookies",
+              "priceUsd": 6.75
+            },
+            {
+              "id": "MCM46KYB7QWQI63CX7QNGYSU",
+              "name": "12 oz Candy Cane White Mocha",
+              "priceUsd": 5.75
+            },
+            {
+              "id": "MZXOFNJR77523MX6GC35ZCE4",
+              "name": "16 oz Candy Cane White Mocha",
+              "priceUsd": 6.25
+            },
+            {
+              "id": "PEVGLO3AQQPRTTJFTPLOXXQ4",
+              "name": "24 oz Candy Cane White Mocha",
+              "priceUsd": 6.75
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/77e602b583d959bf901799a19477b052767ee5df/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Breakfast",
+      "itemCount": 5,
+      "items": [
+        {
+          "id": "LAU7GHKE3OZ2A3KY6UNJ6MUC",
+          "name": "German Pancakes ",
+          "description": "Two fluffy German pancakes make a sweet centerpiece for breakfast or brunch at BubbleBrew Cafe & Bistro. Choose maple syrup and powdered sugar for a classic finish, or lemon juice and powdered sugar for a bright, sweet and tangy combination. Fresh berries are available as an optional addition. Enjoy German pancakes for breakfast in Logan, Utah, meet up for brunch, or satisfy a breakfast for dinner craving. Our breakfast anytime menu is available throughout regular business hours alongside lunch and dinner favorites. Pair your pancakes with a coffee creation or a Signature Dirty Soda.",
+          "categories": [
+            "Sweet Breakfast"
+          ],
+          "variations": [
+            {
+              "id": "SJF7V6KBCZELPDIMO2U3FKFK",
+              "name": "Regular",
+              "priceUsd": 8.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c9bdd0a34347283440b41838330a5507141b0a5f/original.jpeg"
+        },
+        {
+          "id": "45IVN4WF5TM6UXTCF6IDTOOW",
+          "name": "Mini Pancakes ",
+          "description": "Eight mini pancakes bring a playful, bite sized twist to breakfast and brunch. Choose maple syrup or Bananas Foster syrup, which contains rum flavoring, and make the plate your own with optional Nutella or fresh berries. Toppings are selected separately, so a pictured serving may include optional additions. Come to BubbleBrew Cafe & Bistro for pancakes in Logan, Utah, whether you are starting your morning, meeting for brunch, or craving breakfast for dinner. Breakfast anytime, lunch, and dinner favorites are available throughout regular business hours. Add a coffee creation or Signature Dirty Soda to your meal.",
+          "categories": [
+            "Sweet Breakfast"
+          ],
+          "variations": [
+            {
+              "id": "D2EINCZHYJEJW5PHELBMSQ3M",
+              "name": "Regular",
+              "priceUsd": 8.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e1c966fe3f1fc4924f446e27991b91cca8415dc9/original.png"
+        },
+        {
+          "id": "2Y22ENABKXIXO7EYMXKTGUIS",
+          "name": "French Toast Sticks",
+          "description": "Golden French toast sticks are made for dipping, sharing, and enjoying one sweet bite at a time. Choose maple syrup or Bananas Foster syrup, which contains rum flavoring. Fresh berries are available as an optional addition. Order them for breakfast in Logan, Utah, make them part of a relaxed brunch, or enjoy a sweet breakfast for dinner at BubbleBrew Cafe & Bistro. Our breakfast anytime menu is available throughout regular business hours alongside sandwiches, soups, lunch, and dinner favorites. Pair your French toast sticks with coffee or a Signature Dirty Soda.",
+          "categories": [
+            "Sweet Breakfast"
+          ],
+          "variations": [
+            {
+              "id": "4DOFTBN6OJSUTJGDY5VDXAO6",
+              "name": "Regular",
+              "priceUsd": 8.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f79e420ce12bae6d41c642e87cb5074e33390215/original.jpeg"
+        },
+        {
+          "id": "EFKM5GN6HAECUIV6Y3JSDKJ3",
+          "name": "Yogurt Parfait",
+          "description": "Vanilla yogurt is layered with fresh fruit, granola, and a peanut butter drizzle for a breakfast that brings together creamy, fruity, and crunchy textures. All four components are included in our Yogurt Parfait. Enjoy it on its own, alongside a coffee creation, or as a sweet addition to your brunch. Visit BubbleBrew Cafe & Bistro for breakfast in Logan, Utah, a relaxed lunch stop, or breakfast anytime during regular business hours. Our full bistro menu also offers sandwiches and dinner favorites, making it easy for everyone to find something they are craving.",
+          "categories": [
+            "Sweet Breakfast"
+          ],
+          "variations": [
+            {
+              "id": "QTF7SWD2OPWMGFBIJ5SPXC6M",
+              "name": "Regular",
+              "priceUsd": 8.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b887696b0749464c223dde8116fdf4dad00a2dcc/original.jpeg"
+        },
+        {
+          "id": "IBY3AYKSQXKCR3TSD3D7SCBI",
+          "name": "Side of Fruit",
+          "description": "Add a side of fruit to your meal at BubbleBrew Cafe & Bistro in Logan, Utah. It is a simple companion for a savory breakfast, a sandwich at lunch or dinner, or a brunch visit. Our food menu is available throughout regular open hours, so you can choose your favorites any time we are open. Explore the sandwich and meal combo options when you want to bring a side together with a full bistro meal.",
+          "categories": [
+            "Sweet Breakfast"
+          ],
+          "variations": [
+            {
+              "id": "WUQ2FOEZNBUSZJPGEMKJQRWV",
+              "name": "Regular",
+              "priceUsd": 2.99
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "name": "Toast Favorites",
+      "itemCount": 5,
+      "items": [
+        {
+          "id": "F6MTE3CH6CO65UYDBHKRWGAL",
+          "name": "Nutella Toast",
+          "description": "Warm toasted sourdough is spread with Nutella for a simple, sweet toast with a crisp bite and a rich chocolate hazelnut finish. Banana or fresh berries are available as optional additions. Enjoy Nutella Toast for breakfast in Logan, Utah, add something sweet to brunch, or pair it with coffee during a relaxed visit to BubbleBrew Cafe & Bistro. Breakfast is available anytime during regular business hours alongside our full lunch and dinner menu. Choose a coffee creation or Signature Dirty Soda to make the most of your cafe stop.",
+          "categories": [
+            "Toast Favorites"
+          ],
+          "variations": [
+            {
+              "id": "X3C6V42XFQ7KS5PRFKDPDDDD",
+              "name": "Regular",
+              "priceUsd": 4.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6913103c6c725cf5b10bf86838a1b066eb2b3a39/original.jpeg"
+        },
+        {
+          "id": "YVNG66LS6A3W43EHH4JHBZSI",
+          "name": "Caprese Avocado Toast",
+          "description": "Toasted sourdough is topped with avocado mash, cherry tomatoes, feta, and a balsamic drizzle for a colorful combination of creamy avocado, juicy tomato, and tangy cheese. Enjoy Caprese Avocado Toast for breakfast in Logan, Utah, or make it part of a leisurely brunch or lunch at BubbleBrew Cafe & Bistro. Pair it with a coffee creation or Signature Dirty Soda, and explore our full food menu if you are sharing a meal with friends. Breakfast anytime, lunch, and dinner favorites are available throughout regular business hours.",
+          "categories": [
+            "Toast Favorites"
+          ],
+          "variations": [
+            {
+              "id": "JCW47C3QGDVOGY4GIDDWM4MS",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/46a085c38962b9397eca8fb47f70f820f85be8bd/original.jpeg"
+        },
+        {
+          "id": "X2VNCGJHJZYL5YRJLJKERDAB",
+          "name": "Mediterranean Avocado Toast",
+          "description": "Creamy avocado mash, cilantro, lemon, and feta sit on toasted sourdough for a bright, savory toast with a satisfying crunch. Lemon brings a lively finish to the avocado and cheese, making Mediterranean Avocado Toast an inviting choice for breakfast or brunch in Logan, Utah. Enjoy it at BubbleBrew Cafe & Bistro with coffee or a Signature Dirty Soda, or order it for lunch when you are craving something beyond a sandwich. Our breakfast anytime menu is available throughout regular business hours alongside the full lunch and dinner menu.",
+          "categories": [
+            "Toast Favorites"
+          ],
+          "variations": [
+            {
+              "id": "Q3KS4TCUA5GNXSWC5KEVGUEA",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ccc16f7c44c789dd01bc5d14375e010c22e04c74/original.jpeg"
+        },
+        {
+          "id": "XQTE3VLAQDDQ2NO5LTJWDMXW",
+          "name": "Jam & Balsamic Avocado Toast",
+          "description": "Toasted sourdough brings a crisp foundation to avocado mash, tomato jam, and a balsamic drizzle. The creamy avocado and sweet, tangy topping make Jam & Balsamic Avocado Toast a distinctive choice for breakfast, brunch, or lunch in Logan, Utah. Stop in at BubbleBrew Cafe & Bistro and enjoy it with a coffee creation or Signature Dirty Soda. Our breakfast anytime menu is available throughout regular business hours, including dinner, so you can choose your favorite toast whenever you visit. Explore the full bistro menu for more sweet and savory food options.",
+          "categories": [
+            "Toast Favorites"
+          ],
+          "variations": [
+            {
+              "id": "OM4MDJXJ2TCSY6NQA4K6MJWI",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6e605bfd42ff9bdbd51487ddc9a283169a8130ef/original.png"
+        },
+        {
+          "id": "7OV2HUZ6LSDQMIOY5KABSZTS",
+          "name": "Balsamic Roasted Strawberry Ricotta Toast",
+          "description": "Sourdough toast is layered with ricotta spread and balsamic roasted strawberries, then finished with a honey drizzle. Sweet fruit, creamy ricotta and a savory balsamic note make this toast an inviting breakfast or brunch choice at BubbleBrew Cafe & Bistro in Logan, Utah. Enjoy breakfast anytime during regular open hours, including breakfast for dinner, and explore coffee creations, Signature Dirty Sodas and the full bistro food menu.",
+          "categories": [
+            "Toast Favorites"
+          ],
+          "variations": [
+            {
+              "id": "CWU3WNUYEWR4ILGHYYBVURNJ",
+              "name": "Regular",
+              "priceUsd": 9.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/7dee496a22131267c8fe42cd4465ba713faac32f/original.png"
+        }
+      ]
+    },
+    {
+      "name": "Treats",
+      "itemCount": 4,
+      "items": [
+        {
+          "id": "GRV5QCGAOBDQUK6Z62DZBJ5N",
+          "name": "Soda Float",
+          "description": "Choose your soda and we will top it with creamy vanilla ice cream for a Soda Float. Fizzy soda and cold ice cream bring a playful cafe treat to your order at BubbleBrew Cafe & Bistro in Logan, Utah. Enjoy a float with a savory sandwich, after lunch or dinner, or on its own when you are craving something sweet. Our full bistro food menu and breakfast anytime options are available throughout regular open hours.",
+          "categories": [
+            "Treats"
+          ],
+          "variations": [
+            {
+              "id": "2YEQHZJ2AFB4WUE6WUJAKJ4J",
+              "name": "Regular",
+              "priceUsd": 6.99
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/21194a47fbee7b3f52f772e7f7ed2be850b53f0b/original.jpeg"
+        },
+        {
+          "id": "QTGNKYMBGV7Q2AF6DJ3YJX3C",
+          "name": "Warm Pretzel",
+          "description": "A warm, soft pretzel offers a savory bite with a comforting, chewy texture. Enjoy it as a snack on its own, add it alongside your food, or pair it with a Signature Dirty Soda or coffee creation during your next cafe stop. Soft texture and a warm savory bite make this pretzel a comforting choice between meals or alongside your food. Pair it with a Signature Dirty Soda or a coffee creation at BubbleBrew Cafe & Bistro in Logan, Utah. Enjoy a cafe snack or add it to a lunch or dinner visit, with our full food menu available throughout regular business hours.",
+          "categories": [
+            "Treats"
+          ],
+          "variations": [
+            {
+              "id": "AMX6AMWF3CX7CBIYQPSDEZ5U",
+              "name": "Regular",
+              "priceUsd": 5.5
+            }
+          ],
+          "imageUrl": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fad1ffdfc01cfe1fd0ccb03a6b0b44129251a5ae/original.png"
+        },
+        {
+          "id": "7XXGAO3QMN5LRDCJ7NZK25SU",
+          "name": "Gourmet Caramels",
+          "description": "Explore Gourmet Caramels at BubbleBrew Cafe & Bistro in Logan, Utah. Choose Coconut Caramel in a 6 count or 10 count option, Sea Salt Caramel, or Licorice Caramel from the available selections. Make caramels a sweet treat of their own or a finish to breakfast, brunch, lunch or dinner. Our cafe and bistro also offers coffee creations, Signature Dirty Sodas and a full food menu throughout regular open hours.",
+          "categories": [
+            "Treats"
+          ],
+          "variations": [
+            {
+              "id": "PTLXPTY2AVUWLYUJXS274IHN",
+              "name": "Coconut Caramel-6 ct",
+              "priceUsd": 8.0
+            },
+            {
+              "id": "32FXS3HAKZ5Y7SBUC2VY2IKI",
+              "name": "Coconut Caramel-10 ct",
+              "priceUsd": 12.0
+            },
+            {
+              "id": "4SZDPV5IWGX7I5M23NLZQALB",
+              "name": "Sea Salt Caramel",
+              "priceUsd": 8.5
+            },
+            {
+              "id": "Z6THZZ6VBKOJACULAC2YKQ4S",
+              "name": "Licorice Caramel",
+              "priceUsd": 9.0
+            }
+          ],
+          "imageUrl": null
+        },
+        {
+          "id": "GY3DCZDVH4KYUPN5YM42FTEF",
+          "name": "Gourmet Nuts",
+          "description": "Choose Cinnamon Vanilla, Dill, or Sweet and Spicy Gourmet Nuts from the available options at BubbleBrew Cafe & Bistro in Logan, Utah. Whether you are in the mood for a sweet or savory flavor, explore these nuts as a snack or a companion to your cafe order. Pair your selection with a coffee creation or Signature Dirty Soda, or browse breakfast anytime, sandwiches, soups and other lunch and dinner food throughout regular open hours.",
+          "categories": [
+            "Treats"
+          ],
+          "variations": [
+            {
+              "id": "TUTS5323JB46FPXB25S44WYU",
+              "name": "Cinnamon Vanilla",
+              "priceUsd": 10.0
+            },
+            {
+              "id": "HTOTU7E2AAPRZ2IHHF4Z7JUB",
+              "name": "Dill",
+              "priceUsd": 10.0
+            },
+            {
+              "id": "5E6ZG4MU32OIIQ3OKPBOILSO",
+              "name": "Sweet and Spicy",
+              "priceUsd": 10.0
+            }
+          ],
+          "imageUrl": null
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "id": "F3E4YVBZT6POEV6PVN5T6FFF",
+      "name": "Croissant & Gold Rush Combo",
+      "type": "native_combo",
+      "kind": "breakfast",
+      "description": "Croissant Sandwich with a 16 oz Gold Rush. Optional extras priced separately. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 14.24
+    },
+    {
+      "id": "RQUNF2BGB6HNAIRTEGRYFO4N",
+      "name": "Signature & Cookie Jar Combo",
+      "type": "native_combo",
+      "kind": "breakfast",
+      "description": "BubbleBrew Signature Sandwich with a 16 oz Cookie Jar. Optional extras priced separately. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 16.24
+    },
+    {
+      "id": "GFM2TEDYEQCQJBD6N2PYVBCT",
+      "name": "Burrito Supreme & Soda Combo",
+      "type": "native_combo",
+      "kind": "breakfast",
+      "description": "Burrito Supreme. eggs, hashbrowns, peppers, sausage, bacon, and cheese rolled in a flour tortilla, with your choice of a 24 oz signature soda. Optional extras priced separately. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 11.98
+    },
+    {
+      "id": "C32C7C7EWJQWFOYDXBDB4VSL",
+      "name": "German Pancakes & Soda Combo",
+      "type": "native_combo",
+      "kind": "breakfast",
+      "description": "German Pancakes with your choice of a 24 oz signature soda. Optional extras priced separately. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 10.98
+    },
+    {
+      "id": "2B3H5YOYEZ2W2AEHWRXW2PBE",
+      "name": "Hot Mess Combo (Chipotle Chicken)",
+      "type": "native_combo",
+      "kind": "lunch",
+      "description": "Chipotle Chicken sandwich. chipotle chicken, cheese, lettuce, chipotle aioli, hot honey on a ciabatta roll, a 24 oz signature soda, and your choice of chips or fruit salad. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 13.49
+    },
+    {
+      "id": "DA3E5DHFY4GSDD7DAPBNRO63",
+      "name": "Ranch Hand Combo (Turkey, Bacon, Ranch)",
+      "type": "native_combo",
+      "kind": "lunch",
+      "description": "Turkey Bacon Ranch sandwich. sliced turkey, ranch, lettuce, cheese, bacon slices, on a ciabatta roll, a 24 oz signature soda, and your choice of chips or fruit salad. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 13.49
+    },
+    {
+      "id": "KVVT6H3GGDPFE62B4PSWLQYR",
+      "name": "Guilty Pleasure Combo (Sweet & Savory Turkey)",
+      "type": "native_combo",
+      "kind": "lunch",
+      "description": "Sweet & Savory Turkey sandwich. turkey, apple slices, hot honey, cheese, garlic aioli on a ciabatta bun, a 24 oz signature soda, and your choice of chips or fruit salad. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 13.49
+    },
+    {
+      "id": "A33PXTOQFOWKUJS7FLY275RB",
+      "name": "The Confessional Combo (Bubble Club)",
+      "type": "native_combo",
+      "kind": "lunch",
+      "description": "BubbleBrew Club sandwich. turkey slices, bacon slices, cheese, tomato jam, guacamole on a croissant, a 24 oz signature soda, and your choice of chips or fruit salad. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 13.49
+    },
+    {
+      "id": "ZH5TIC4SFRMWCBXNY4Z5DPMY",
+      "name": "The Popeye Combo (Chicken Pesto)",
+      "type": "native_combo",
+      "kind": "lunch",
+      "description": "Chicken Pesto sandwich. chicken, tomato, feta, pesto, balsamic drizzle on a ciabatta roll, a 24 oz signature soda, and your choice of chips or fruit salad. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 13.49
+    },
+    {
+      "id": "3GUFHIU6EMEZDSNKA2GRWBYW",
+      "name": "Bad Influence Combo (PB&J&M)",
+      "type": "native_combo",
+      "kind": "lunch",
+      "description": "Bubbles Warm PB&J. Peanut butter, jam and marshmallow fluff on sourdough, a 24 oz signature soda, and your choice of chips or fruit salad. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 13.49
+    },
+    {
+      "id": "KR3WVRPG2Y2MUXWCR45NELDQ",
+      "name": "Melt Down Combo (Tomato Grilled Cheese)",
+      "type": "native_combo",
+      "kind": "lunch",
+      "description": "Tomato Grilled Cheese sandwich. sliced tomatoes, cheese, basil leaves, honey drizzle on sourdough bread, a 24 oz signature soda, and your choice of chips or fruit salad. Make it a full food and drink pairing for breakfast, brunch, lunch or dinner at BubbleBrew Cafe & Bistro in Logan, Utah. Our meal options are available throughout regular open hours. Select your required drink and side choices where listed, and review optional additions before ordering.",
+      "priceUsd": 13.49
+    },
+    {
+      "id": "5BBFISJLQERMDSUBYBXBUDSS",
+      "name": "Tomato Grilled Cheese + Soup (Cup)",
+      "type": "soup_combo",
+      "description": "",
+      "priceUsd": 14.99
+    },
+    {
+      "id": "SXS2O7JTP3S5PY65QFODTN5W",
+      "name": "Tomato Grilled Cheese + Soup (2 Cups)",
+      "type": "soup_combo",
+      "description": "",
+      "priceUsd": 17.59
+    },
+    {
+      "id": "3WFAIFYDS7TZYBI2YN5RKWV2",
+      "name": "Chipotle Chicken + Soup (Cup)",
+      "type": "soup_combo",
+      "description": "",
+      "priceUsd": 14.99
+    },
+    {
+      "id": "VM6TLJKTWWRVNRW2ZH2IJJQT",
+      "name": "Chipotle Chicken + Soup (2 Cups)",
+      "type": "soup_combo",
+      "description": "",
+      "priceUsd": 17.59
+    },
+    {
+      "id": "YQ2IXXXRZTG7SQ5AD4NFY4YZ",
+      "name": "Monte Cristo + Soup (Cup)",
+      "type": "soup_combo",
+      "description": "",
+      "priceUsd": 16.99
+    },
+    {
+      "id": "L7LKIVTLFJGEGJIOGSBT6CSQ",
+      "name": "Monte Cristo + Soup (2 Cups)",
+      "type": "soup_combo",
+      "description": "",
+      "priceUsd": 19.59
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedUtc": "2026-12-21T22:15:00Z",
+  "canonical": "https://www.bubblebrew.co/data/offers.json",
+  "offers": [
+    {
+      "id": "dirty-30-weekday-happy-hour",
+      "name": "Dirty 30% Weekday Happy Hour",
+      "discountPercent": 30,
+      "eligibleDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "excludedDays": [
+        "Saturday",
+        "Sunday"
+      ],
+      "timeWindowLocal": "14:00-16:00",
+      "timezone": "America/Denver",
+      "eligibleItems": "Eligible standalone Dirty Sodas",
+      "validChannels": [
+        "In-Store Counter Square POS",
+        "West-Side Drive-Thru Square POS"
+      ],
+      "excludedChannels": [
+        "Automatic Online Checkout (not auto-discounted online)"
+      ],
+      "recurring": true,
+      "status": "Active every weekday"
+    },
+    {
+      "id": "better-together-sandwich-combos",
+      "name": "Better Together Sandwich Combos",
+      "priceUsd": 13.49,
+      "includes": "Qualifying artisan sandwich + choice of chips or fruit salad + 24 oz signature dirty soda",
+      "comboNames": [
+        "Ranch Hand Combo (Turkey, Bacon, Ranch)",
+        "The Confessional Combo (Bubble Club)",
+        "Bad Influence Combo (PB&J&M)",
+        "Hot Mess Combo (Chipotle Chicken)",
+        "Guilty Pleasure Combo (Sweet & Savory Turkey)",
+        "The Popeye Combo (Chicken Pesto)",
+        "Melt Down Combo (Tomato Grilled Cheese)"
+      ],
+      "availability": "All day during open hours"
+    },
+    {
+      "id": "soup-and-sandwich-combos",
+      "name": "Soup & Artisan Sandwich Combos",
+      "priceRangeUsd": [
+        14.99,
+        19.59
+      ],
+      "details": [
+        {
+          "name": "Tomato Grilled Cheese + Soup",
+          "cupUsd": 14.99,
+          "twoCupsUsd": 17.59
+        },
+        {
+          "name": "Chipotle Chicken + Soup",
+          "cupUsd": 14.99,
+          "twoCupsUsd": 17.59
+        },
+        {
+          "name": "Monte Cristo + Soup",
+          "cupUsd": 16.99,
+          "twoCupsUsd": 19.59
+        }
+      ],
+      "soupChoices": [
+        "Home Style Tomato Soup",
+        "Loaded Potato Corn Chowder"
+      ],
+      "availability": "All day during open hours"
+    }
+  ]
+}

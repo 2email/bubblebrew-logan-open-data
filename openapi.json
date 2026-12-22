@@ -1,0 +1,478 @@
+{
+  "openapi": "3.1.2",
+  "info": {
+    "title": "BubbleBrew Cafe & Bistro Public Visitor, Open-Data & Agentic Knowledge API",
+    "version": "2026-12-21",
+    "description": "Read-only public menu, pricing, 13-hour schedule, 54 regular & 31 sugar-free syrup matrix, Cache County 12-mile comparison study, 516-Dataset DataCatalog, downloadable CSV/NDJSON exports, 175 canonical page knowledge endpoints, and Streamable HTTP MCP endpoint for BubbleBrew Cafe & Bistro (185 E Cache Valley Blvd Suite 105, Logan, UT 84341). No authentication required. No orders or private customer records exposed.",
+    "contact": {
+      "name": "BubbleBrew Cafe & Bistro",
+      "email": "admin@bubblebrew.co",
+      "url": "https://www.bubblebrew.co/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://www.bubblebrew.co",
+      "description": "Production canonical host"
+    }
+  ],
+  "paths": {
+    "/datasets.json": {
+      "get": {
+        "operationId": "getDataCatalog",
+        "summary": "Schema.org DataCatalog indexing 516 bespoke page Datasets and CSV/JSONL exports",
+        "responses": {
+          "200": {
+            "description": "JSON-LD DataCatalog",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/catalog.json": {
+      "get": {
+        "operationId": "getOpenDataCatalog",
+        "summary": "Compact index of all BubbleBrew open-data JSON, CSV, and NDJSON endpoints with SHA-256 digests",
+        "responses": {
+          "200": {
+            "description": "Open data catalog",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/menu/index.json": {
+      "get": {
+        "operationId": "getCompactMenuIndex",
+        "summary": "Compact live Square menu manifest (108 retail items, 17 combos, Brown Sugar Chili, 54 regular & 31 SF syrups)",
+        "responses": {
+          "200": {
+            "description": "Menu JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/hours.json": {
+      "get": {
+        "operationId": "getOpeningHours",
+        "summary": "Verified opening hours (Mon-Sat 7 AM-8 PM, Sun 7 AM-3 PM MT) and hourly daypart guide",
+        "responses": {
+          "200": {
+            "description": "Hours JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/offers.json": {
+      "get": {
+        "operationId": "getOffers",
+        "summary": "Verified $13.49 Better Together combos, Soup & Sandwich combos, and Mon-Fri 2-4 PM Dirty 30% Weekday Happy Hour",
+        "responses": {
+          "200": {
+            "description": "Offers JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/location.json": {
+      "get": {
+        "operationId": "getLocationAndAmenities",
+        "summary": "Storefront address, west-side drive-thru, luxury blue-leather booths, fast Wi-Fi, outlets & contact details",
+        "responses": {
+          "200": {
+            "description": "Location JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/menu-items.csv": {
+      "get": {
+        "operationId": "getMenuItemsCsv",
+        "summary": "Downloadable CSV of all 108 retail items, Brown Sugar Chili, and 17 combos with live USD pricing",
+        "responses": {
+          "200": {
+            "description": "CSV export",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/syrups-54-regular-31-sf.csv": {
+      "get": {
+        "operationId": "getSyrupsMatrixCsv",
+        "summary": "Downloadable CSV of all 54 regular and 31 separately documented sugar-free syrups across 61 flavor families",
+        "responses": {
+          "200": {
+            "description": "CSV export",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/hourly-schedule.csv": {
+      "get": {
+        "operationId": "getHourlyScheduleCsv",
+        "summary": "Downloadable CSV mapping every opening hour (Mon-Sat 7 AM-8 PM, Sun 7 AM-3 PM) to food, drinks, Happy Hour & owning URL",
+        "responses": {
+          "200": {
+            "description": "CSV export",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/cache-county-53-venue-comparison.csv": {
+      "get": {
+        "operationId": "getCacheCountyComparisonCsv",
+        "summary": "Downloadable CSV of sourced Cache County 12-mile menu and flavor comparison study rows",
+        "responses": {
+          "200": {
+            "description": "CSV export",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/menu-and-qa.jsonl": {
+      "get": {
+        "operationId": "getMenuAndQaJsonl",
+        "summary": "Streaming NDJSON combining live menu items, combos, and verified page-contract Q&A records across all 175 URLs",
+        "responses": {
+          "200": {
+            "description": "NDJSON stream",
+            "content": {
+              "application/x-ndjson": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/menu": {
+      "get": {
+        "operationId": "getRawSquareMenu",
+        "summary": "Raw Square synced menu API response",
+        "responses": {
+          "200": {
+            "description": "Menu JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ai-answers.json": {
+      "get": {
+        "operationId": "getHomepageAiAnswers",
+        "summary": "22,600+ verified homepage AI Q&A corpus",
+        "responses": {
+          "200": {
+            "description": "Homepage Q&A JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ai-menu-coverage.json": {
+      "get": {
+        "operationId": "getFullMenuCoverageJson",
+        "summary": "Full 184-item x 155+ per-item verified Q&A coverage corpus",
+        "responses": {
+          "200": {
+            "description": "Menu coverage JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ai-menu-guide.md": {
+      "get": {
+        "operationId": "getAiMenuGuideMd",
+        "summary": "Markdown menu guide",
+        "responses": {
+          "200": {
+            "description": "Markdown",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getRootLlmsTxt",
+        "summary": "Sitewide LLMs discovery index across all 175 canonical URLs",
+        "responses": {
+          "200": {
+            "description": "Plain text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getRootLlmsFullTxt",
+        "summary": "Comprehensive sitewide LLMs knowledge document",
+        "responses": {
+          "200": {
+            "description": "Plain text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "operationId": "getSitemapXml",
+        "summary": "Canonical XML sitemap listing all 175 live pages and verified image references",
+        "responses": {
+          "200": {
+            "description": "XML sitemap",
+            "content": {
+              "application/xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/journal/{slug}/ai-full.md": {
+      "get": {
+        "operationId": "getJournalMarkdown",
+        "summary": "Full Markdown research dossier for any of the 18 BubbleBrew Logan Journal studies",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Markdown",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/{pagePath}/ai-answers.json": {
+      "get": {
+        "operationId": "getPageAiAnswersJson",
+        "summary": "Verified Q&A corpus JSON for any of the 175 canonical BubbleBrew pages",
+        "parameters": [
+          {
+            "name": "pagePath",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Page Q&A JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "operationId": "invokeMcpStreamableHttp",
+        "summary": "Streamable HTTP Model Context Protocol (MCP) JSON-RPC 2.0 endpoint supporting tools/list, get_visit_info, search_menu, get_item_options, match_preferences, suggest_pairings, get_catering, lookup_page_answers (177 canonicals), and route_intent_to_canonical",
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 or SSE stream",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              },
+              "text/event-stream": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/mcp/server-card.json": {
+      "get": {
+        "operationId": "getMcpServerCard",
+        "summary": "MCP Server Card indexing all 175 canonical pages, bound keywords, exclusive decisions & sibling delegations",
+        "responses": {
+          "200": {
+            "description": "MCP Server Card JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/api-catalog": {
+      "get": {
+        "operationId": "getRfc9727ApiCatalog",
+        "summary": "RFC 9727 API Catalog linkset indexing 900+ BubbleBrew knowledge, feed & open-data resources",
+        "responses": {
+          "200": {
+            "description": "RFC 9727 linkset+json",
+            "content": {
+              "application/linkset+json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/agent-skills/bubblebrew-visit/SKILL.md": {
+      "get": {
+        "operationId": "getAgentSkillMd",
+        "summary": "BubbleBrew Visit Agent Skill with full intent-to-canonical routing table",
+        "responses": {
+          "200": {
+            "description": "Skill Markdown",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
