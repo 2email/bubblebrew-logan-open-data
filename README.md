@@ -43,3 +43,17 @@ Machine-readable SHA-256 checksums are also published in [`CHECKSUMS.json`](./CH
 - **Publisher:** BubbleBrew Cafe & Bistro (Logan, Utah).
 - **Canonical Attribution:** Please cite `https://www.bubblebrew.co/` and the specific canonical dataset URL above when referencing menu items, USD prices, syrup inventories, hours, or Cache County comparison figures.
 - **License:** Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE) for factual public-dataset reuse, AI/agentic retrieval, and local culinary research. Live commercial prices and checkout remain authoritative at [https://menu.bubblebrew.co/](https://menu.bubblebrew.co/) and [https://order.bubblebrew.co/](https://order.bubblebrew.co/).
+
+## Regional Companion Extensions (2026-12-23)
+
+All 12 canonical `www.bubblebrew.co` mirror files above remain byte-identical. The three derived/companion files below support our disclosed single-storefront regional guides on `FoodLogan.com` and `CoffeeLogan.net`:
+
+| File | Description |
+|---|---|
+| `flavor-families.csv` | 61 distinct flavor families derived from `syrups-54-regular-31-sf.csv` (54 regular, 31 sugar-free, 24 dual-tier) |
+| `cache-valley-sunday-hours-snapshot.csv` | Dated `2026-12-23` Sunday-hours public snapshot with per-row source URL & verification method |
+| `regional-companion-tools.json` | Machine-readable index of all 6 interactive HTML + Markdown companion tools |
+
+### Live Disclosed Regional Tools
+- **CoffeeLogan.net:** [Utah Dirty Soda & 31 Sugar-Free Syrup Builder](https://coffeelogan.net/utah-dirty-soda-syrup-builder/) · [Logan & USU Study-Cafe Guide](https://coffeelogan.net/logan-study-cafes-wifi-outlets/) · [Aggies Game-Day Coffee & Drink Planner](https://coffeelogan.net/usu-game-day-coffee-and-drinks/)
+- **FoodLogan.com:** [Bear Lake & Logan Canyon Food Stop Planner](https://foodlogan.com/bear-lake-logan-canyon-food-planner/) · [Cache Valley Open-Sunday Restaurant Guide](https://foodlogan.com/cache-valley-open-sunday-restaurants/) · [USU Parent Weekend & Group Catering Planner](https://foodlogan.com/usu-parent-weekend-catering-planner/)

@@ -1,0 +1,62 @@
+flavor_family,group,has_regular,has_sugar_free,dual_available,regular_label,sugar_free_label
+Almond,Nutty & Roasted,true,false,false,Almond,
+Almond Horchata,"Cream, Sweet & Spice",true,false,false,Almond Horchata,
+Almond Roca,Nutty & Roasted,true,false,false,Almond Roca,
+Apple,Fruit & Berry,true,false,false,Apple,
+Banana,Tropical,true,true,true,Crème de Banana / Banana,SF Banana
+Black Cherry,Fruit & Berry,false,true,false,,SF Black Cherry
+Blackberry,Fruit & Berry,true,true,true,Blackberry,SF Blackberry
+Blood Orange,Citrus,true,false,false,Blood Orange,
+Blue Curaçao,Tropical,true,false,false,Blue Curaçao,
+Blue Raspberry,Fruit & Berry,true,true,true,Blue Raspberry,SF Blue Raspberry
+Blueberry,Fruit & Berry,true,true,true,Blueberry,SF Blueberry
+Brown Butter Toffee,"Cream, Sweet & Spice",true,false,false,Brown Butter Toffee,
+Brown Sugar Cinnamon,"Cream, Sweet & Spice",false,true,false,,SF Brown Sugar Cinnamon
+Butterscotch,"Cream, Sweet & Spice",true,true,true,Butterscotch,SF Butterscotch
+Caramel,"Cream, Sweet & Spice",true,true,true,Caramel,SF Caramel
+Caramel Apple Butter,Fruit & Berry,true,false,false,Caramel Apple Butter,
+Cheesecake,"Cream, Sweet & Spice",true,false,false,Cheesecake,
+Cherry,Fruit & Berry,true,true,true,Cherry,SF Cherry
+Chocolate,"Cream, Sweet & Spice",false,true,false,,SF Chocolate
+Chocolate Milano,"Cream, Sweet & Spice",true,false,false,Chocolate Milano,
+Cinnamon,"Cream, Sweet & Spice",true,false,false,Cinnamon,
+Coconut,Tropical,true,true,true,Coconut,SF Coconut
+Cookie Butter,"Cream, Sweet & Spice",true,false,false,Cookie Butter,
+Crème de Menthe,Specialty & Classic,true,false,false,Crème de Menthe,
+Dragon Fruit,Tropical,true,false,false,Dragon Fruit,
+English Toffee,"Cream, Sweet & Spice",false,true,false,,SF English Toffee
+Grape,Fruit & Berry,true,false,false,Grape,
+Green Apple,Fruit & Berry,true,false,false,Green Apple,
+Grenadine,Specialty & Classic,true,false,false,Grenadine,
+Guava,Tropical,true,false,false,Guava,
+Hazelnut,Nutty & Roasted,true,true,true,Hazelnut,SF Hazelnut
+Huckleberry,Fruit & Berry,true,false,false,Huckleberry,
+Irish Cream,"Cream, Sweet & Spice",true,true,true,Irish Cream,SF Irish Cream
+Kiwi,Tropical,true,false,false,Kiwi,
+Lavender,Floral & Botanical,true,true,true,Lavender,SF Lavender
+Lemon,Citrus,false,true,false,,SF Lemon
+Lime,Citrus,true,true,true,Lime,SF Lime
+Mango,Tropical,true,true,true,Mango,SF Mango
+Maple,"Cream, Sweet & Spice",true,false,false,Maple,
+Maple Pancake,"Cream, Sweet & Spice",true,false,false,Maple Pancake,
+Orange,Citrus,true,true,true,Orange,SF Orange
+Passion Fruit,Tropical,true,false,false,Passion Fruit,
+Peach,Fruit & Berry,true,true,true,Peach,SF Peach
+Peanut Butter,Nutty & Roasted,true,false,false,Peanut Butter,
+Peanut Butter Cup,Nutty & Roasted,false,true,false,,SF Peanut Butter Cup
+Peppermint,"Cream, Sweet & Spice",true,true,true,Peppermint,SF Peppermint
+Pineapple,Fruit & Berry,true,true,true,Pineapple,SF Pineapple
+Pistachio,Nutty & Roasted,true,false,false,Pistachio,
+Pomegranate,Fruit & Berry,true,true,true,Pomegranate,SF Pomegranate
+Prickly Pear,Fruit & Berry,true,false,false,Prickly Pear,
+Pumpkin Pie,Specialty & Classic,true,false,false,Pumpkin Pie,
+Raspberry,Fruit & Berry,true,true,true,Raspberry,SF Red Raspberry
+Ruby Red Grapefruit,Citrus,true,false,false,Ruby Red Grapefruit,
+Salted Caramel,"Cream, Sweet & Spice",true,true,true,Salted Caramel,SF Salted Caramel
+Sour Candy,Specialty & Classic,true,false,false,Sour Candy,
+Strawberry,Fruit & Berry,true,true,true,Strawberry,SF Strawberry
+Toasted Marshmallow,"Cream, Sweet & Spice",true,true,true,Toasted Marshmallow,SF Toasted Marshmallow
+Vanilla,"Cream, Sweet & Spice",true,true,true,Vanilla,SF Vanilla
+Watermelon,Fruit & Berry,true,true,true,Watermelon,SF Watermelon
+White Chocolate,"Cream, Sweet & Spice",false,true,false,,SF White Chocolate
+White Peach,Fruit & Berry,true,false,false,White Peach,

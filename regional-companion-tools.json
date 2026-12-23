@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedDate": "2026-12-23",
+  "disclosure": "FoodLogan.com and CoffeeLogan.net are owned and operated by BubbleBrew Cafe & Bistro (single storefront in Logan, UT). Not independent third-party rankings.",
+  "authoritativeMainSite": "https://www.bubblebrew.co/",
+  "interactiveTools": [
+    {
+      "domain": "coffeelogan.net",
+      "url": "https://coffeelogan.net/utah-dirty-soda-syrup-builder/",
+      "markdown": "https://coffeelogan.net/utah-dirty-soda-syrup-builder/index.md",
+      "title": "Utah Dirty Soda & 31 Sugar-Free Syrup Builder"
+    },
+    {
+      "domain": "coffeelogan.net",
+      "url": "https://coffeelogan.net/logan-study-cafes-wifi-outlets/",
+      "markdown": "https://coffeelogan.net/logan-study-cafes-wifi-outlets/index.md",
+      "title": "Logan & USU Study-Cafe Guide (Wi-Fi, Outlets & Hours)"
+    },
+    {
+      "domain": "coffeelogan.net",
+      "url": "https://coffeelogan.net/usu-game-day-coffee-and-drinks/",
+      "markdown": "https://coffeelogan.net/usu-game-day-coffee-and-drinks/index.md",
+      "title": "Aggies Game-Day Coffee & Drink Planner"
+    },
+    {
+      "domain": "foodlogan.com",
+      "url": "https://foodlogan.com/bear-lake-logan-canyon-food-planner/",
+      "markdown": "https://foodlogan.com/bear-lake-logan-canyon-food-planner/index.md",
+      "title": "Bear Lake & Logan Canyon Food Stop Planner (US-89/91)"
+    },
+    {
+      "domain": "foodlogan.com",
+      "url": "https://foodlogan.com/cache-valley-open-sunday-restaurants/",
+      "markdown": "https://foodlogan.com/cache-valley-open-sunday-restaurants/index.md",
+      "title": "Cache Valley Open-Sunday Restaurant Guide"
+    },
+    {
+      "domain": "foodlogan.com",
+      "url": "https://foodlogan.com/usu-parent-weekend-catering-planner/",
+      "markdown": "https://foodlogan.com/usu-parent-weekend-catering-planner/index.md",
+      "title": "USU Parent Weekend & Group Catering Planner"
+    }
+  ],
+  "syrupSummary": {
+    "regular": 54,
+    "sugarFree": 31,
+    "totalRows": 85,
+    "distinctFamilies": 61,
+    "dualTierFamilies": 24,
+    "regularOnly": 30,
+    "sugarFreeOnly": 7
+  }
+}
