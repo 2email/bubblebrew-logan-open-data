@@ -1,0 +1,52 @@
+{
+  "business": "BubbleBrew Cafe & Bistro",
+  "address": "185 E Cache Valley Blvd, Suite 105, Logan, UT 84341",
+  "address_alias": "185 E 1250 N, Suite 105, Logan, UT 84341",
+  "phone": "(435) 767-7867",
+  "regular_hours": "Mon-Sat 07:00-20:00; Sun 07:00-15:00 America/Denver",
+  "source_snapshot": "live_square_menu_20261221.json",
+  "updated": "2026-12-23",
+  "availability_note": "All legitimate menu items are available open to close.",
+  "matcha_count": 9,
+  "matcha_note": "Made with Ujido matcha.",
+  "matcha_drinks": [
+    "Brown Sugar Matcha",
+    "Honey Matcha",
+    "Lavender Matcha",
+    "Raspberry Matcha",
+    "Strawberry Matcha",
+    "Traditional Matcha",
+    "Vanilla Matcha",
+    "White Chocolate Matcha",
+    "White Chocolate Raspberry Matcha"
+  ],
+  "chai_count": 8,
+  "chai_drinks": [
+    "Brown Sugar Chai",
+    "Caramel Chai",
+    "Classic Chai",
+    "Dirty Chai",
+    "Honey Chai",
+    "Seasonal Chai",
+    "Vanilla Chai",
+    "White Chocolate Chai"
+  ],
+  "hot_chocolate_count": 7,
+  "classic_hot_chocolates": [
+    "Classic Hot Chocolate",
+    "White Hot Chocolate"
+  ],
+  "signature_hot_chocolates": [
+    "Cookie Butter Hot Chocolate",
+    "Peanut Butter Cup Hot Chocolate",
+    "S'Mores Hot Chocolate",
+    "Salted Caramel Hot Chocolate",
+    "White Chocolate Raspberry Hot Chocolate"
+  ],
+  "syrup_customization": {
+    "regular": 54,
+    "sugar_free": 31,
+    "distinct_families": 61,
+    "dual_tier_families": 24
+  }
+}

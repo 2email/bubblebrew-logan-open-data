@@ -57,3 +57,9 @@ All 12 canonical `www.bubblebrew.co` mirror files above remain byte-identical. T
 ### Live Disclosed Regional Tools
 - **CoffeeLogan.net:** [Utah Dirty Soda & 31 Sugar-Free Syrup Builder](https://coffeelogan.net/utah-dirty-soda-syrup-builder/) · [Logan & USU Study-Cafe Guide](https://coffeelogan.net/logan-study-cafes-wifi-outlets/) · [Aggies Game-Day Coffee & Drink Planner](https://coffeelogan.net/usu-game-day-coffee-and-drinks/)
 - **FoodLogan.com:** [Bear Lake & Logan Canyon Food Stop Planner](https://foodlogan.com/bear-lake-logan-canyon-food-planner/) · [Cache Valley Open-Sunday Restaurant Guide](https://foodlogan.com/cache-valley-open-sunday-restaurants/) · [USU Parent Weekend & Group Catering Planner](https://foodlogan.com/usu-parent-weekend-catering-planner/)
+
+## Round 3 Regional & Seasonal Datasets (2026-12-23)
+- `sugar-free-31-syrups.csv`: All 31 separately documented sugar-free syrups, flavor-family overlap with the 54 regular syrups, and total-sugar caveat.
+- `logan-matcha-chai-hot-chocolate.json`: All 9 Ujido matcha drinks, 8 chai drinks, and 7 gourmet hot chocolates (2 classic + 5 signature) from `live_square_menu_20261221.json`.
+- `happy-hour-terms.json`: Dirty 30% Weekday Happy Hour (Mon-Fri 2-4 PM MT, in-store counter & west-side drive-thru Square POS only).
+- `beaver-mountain-logan-canyon-corridor.csv`: Verified Logan/US-89 winter corridor dining & drink reference (no fabricated drive times or lift prices; verify road/holiday hours directly).

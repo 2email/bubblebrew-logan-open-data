@@ -1,0 +1,26 @@
+{
+  "business": "BubbleBrew Cafe & Bistro",
+  "offer_name": "Dirty 30% Weekday Happy Hour",
+  "discount": "30% off eligible standalone Dirty Sodas",
+  "days": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "time_window": "14:00-16:00 America/Denver (2:00 PM - 4:00 PM MT)",
+  "eligible_channels": [
+    "In-store counter Square POS",
+    "West-side drive-thru Square POS"
+  ],
+  "exclusions": [
+    "Weekends (Saturday-Sunday)",
+    "Combos",
+    "Automatic online ordering"
+  ],
+  "location": "185 E Cache Valley Blvd, Suite 105, Logan, UT 84341",
+  "menu_url": "https://menu.bubblebrew.co/",
+  "companion_guide_url": "https://coffeelogan.net/cache-valley-happy-hour-and-afternoon-drink-deals/",
+  "verified_date": "2026-12-23"
+}
