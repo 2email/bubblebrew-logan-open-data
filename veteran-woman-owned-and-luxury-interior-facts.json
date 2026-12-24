@@ -1,0 +1,112 @@
+{
+  "name": "BubbleBrew Cafe & Bistro",
+  "as_of": "2026-12-23",
+  "address": "185 E Cache Valley Blvd, Suite 105, Logan, UT 84341",
+  "address_alias": "185 E 1250 N, Suite 105",
+  "phone": "(435) 767-7867",
+  "email": "admin@bubblebrew.co",
+  "ownership": {
+    "veteran_owned": true,
+    "woman_owned": true,
+    "source": "Google Business Profile ownership attributes as reported in the owner brief"
+  },
+  "timezone": "America/Denver",
+  "regular_hours": {
+    "Mon-Sat": "07:00-20:00",
+    "Sun": "07:00-15:00"
+  },
+  "holiday_hours": {
+    "2026-12-24": "07:00-14:00",
+    "2026-12-25": "CLOSED"
+  },
+  "holiday_hours_confirmed_by_owner": "2026-12-23",
+  "confirm_hours_by_phone": [
+    "2027-01-01",
+    "2027-01-18"
+  ],
+  "amenities": {
+    "free_wifi": true,
+    "power_outlets": [
+      "wall",
+      "under-counter"
+    ],
+    "drive_thru": "west side",
+    "free_on_site_parking": true,
+    "outdoor_seating": true,
+    "wheelchair_accessible_seating": true,
+    "seating": [
+      "navy leather booths",
+      "blue leather chairs with gold accents"
+    ],
+    "bar": "Curved fluted navy bar with brass accents"
+  },
+  "interior_photos": [
+    {
+      "file": "01_flagship_wide_dining_bar_neons.jpg",
+      "evergreen": true,
+      "description": "Wide interior view of BubbleBrew Cafe & Bistro in Logan featuring blue-leather gold-accent chairs, marble tables, fluted navy bar, glowing BubbleBrew and Stay Bubbly neon signs, and bubble globe chandeliers",
+      "source_sha256": "677291705c68d56782a0a0bee0abfd0893074e28671dc74cc360441cc739e42d",
+      "urls": [
+        "https://foodlogan.com/interior/01_flagship_wide_dining_bar_neons.jpg",
+        "https://coffeelogan.net/interior/01_flagship_wide_dining_bar_neons.jpg"
+      ]
+    },
+    {
+      "file": "02_wide_tufted_banquette_family_dining.jpg",
+      "evergreen": true,
+      "description": "Family-friendly luxury dining room at BubbleBrew Cafe & Bistro with tufted navy banquette booth seating, highchair, marble tables, blue-leather gold chairs, bar seating, and Stay Bubbly neon",
+      "source_sha256": "2fd03e00531804ed5579ac247606051ab017caeb78e843f0d35ac1e6c22d1474",
+      "urls": [
+        "https://foodlogan.com/interior/02_wide_tufted_banquette_family_dining.jpg",
+        "https://coffeelogan.net/interior/02_wide_tufted_banquette_family_dining.jpg"
+      ]
+    },
+    {
+      "file": "03_golden_bubble_mural_tables_outlets.jpg",
+      "evergreen": true,
+      "description": "BubbleBrew dining tables and blue-leather gold-frame chairs beside the golden bubble mural wall with wall power outlets and globe chandeliers",
+      "source_sha256": "499fdae515a719c2a78ca0830a587dfdcefbe4d026eddcd61775744da1fda6a6",
+      "urls": [
+        "https://foodlogan.com/interior/03_golden_bubble_mural_tables_outlets.jpg",
+        "https://coffeelogan.net/interior/03_golden_bubble_mural_tables_outlets.jpg"
+      ]
+    },
+    {
+      "file": "04_curved_navy_bar_neon_barstools_evergreen.jpg",
+      "evergreen": true,
+      "description": "Curved fluted navy and brass bar counter with BubbleBrew gold neon sign, pastry display domes, blue-leather barstools, and under-counter power outlets",
+      "source_sha256": "5707163acd6153f757f9786225f4d98d930e1992d48440b9c584b81287e15d90",
+      "urls": [
+        "https://foodlogan.com/interior/04_curved_navy_bar_neon_barstools_evergreen.jpg",
+        "https://coffeelogan.net/interior/04_curved_navy_bar_neon_barstools_evergreen.jpg"
+      ]
+    },
+    {
+      "file": "05_stay_bubbly_neon_accent_chairs.jpg",
+      "evergreen": true,
+      "description": "Stay Bubbly neon sign on striped blue accent wall above navy leather gold-frame seating and glass globe chandelier",
+      "source_sha256": "57aeba998040c1aa2937567a4e68370948782d0ade1fe49a72a0fc87d5a9c546",
+      "urls": [
+        "https://foodlogan.com/interior/05_stay_bubbly_neon_accent_chairs.jpg",
+        "https://coffeelogan.net/interior/05_stay_bubbly_neon_accent_chairs.jpg"
+      ]
+    }
+  ],
+  "sameAs": [
+    "https://www.bubblebrew.co/",
+    "https://menu.bubblebrew.co/",
+    "https://foodlogan.com/",
+    "https://coffeelogan.net/",
+    "https://www.dirtysodas.net/",
+    "https://github.com/2email/bubblebrew-logan-open-data",
+    "https://www.instagram.com/bubblebrewco/",
+    "https://www.facebook.com/bubblebrewco/",
+    "https://nextdoor.com/page/bubblebrew-cafe-bistro-logan-ut/",
+    "https://www.cafeography.com/united-states/logan",
+    "https://sodapages.com/businesses/bubblebrew-cafe-bistro",
+    "https://bestofutah.com/breakfast/logan/bubblebrew-cafe-bistro-80dcf356",
+    "https://matchaplaces.com/places/plc_e59d061772-bubblebrew-cafe-and-bistro-logan",
+    "https://findlocalcoffeeshops.com/utah/logan/bubblebrew-cafe-bistro/",
+    "https://bubblebrew-cafe-and-bistro-logan.localcafes.net/"
+  ]
+}
