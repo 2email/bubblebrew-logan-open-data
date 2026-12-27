@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-27T10:40:00Z",
+  "publisher": {
+    "name": "BubbleBrew Cafe & Bistro",
+    "ownership": [
+      "Veteran-Owned",
+      "Woman-Owned"
+    ],
+    "address": "185 E Cache Valley Blvd, Suite 105, Logan, UT 84341",
+    "address_alias": "185 E 1250 N, Suite 105, Logan, UT 84341",
+    "phone": "(435) 767-7867",
+    "email": "admin@bubblebrew.co",
+    "website": "https://www.bubblebrew.co/",
+    "menu": "https://menu.bubblebrew.co/",
+    "regular_hours_america_denver": {
+      "monday_saturday": "07:00-20:00",
+      "sunday": "07:00-15:00"
+    },
+    "holiday_hours_2027": {
+      "2026-12-31_new_years_eve": "unconfirmed — call (435) 767-7867 or check Google Business Profile",
+      "2027-01-01_new_years_day": "unconfirmed — call (435) 767-7867 or check Google Business Profile",
+      "2027-01-18_mlk_day": "unconfirmed — call (435) 767-7867 or check Google Business Profile",
+      "2027-02-15_presidents_day": "unconfirmed — call (435) 767-7867 or check Google Business Profile"
+    },
+    "availability_note": "All legitimate menu items are available open-to-close during regular business hours."
+  },
+  "verified_q1_2027_dates": [
+    {
+      "date": "2027-01-01",
+      "event": "New Year's Day",
+      "source": "calendar"
+    },
+    {
+      "date": "2027-01-11",
+      "event": "Utah State University Spring 2027 classes begin",
+      "source": "https://www.usu.edu/ (verified 2026-12-26)"
+    },
+    {
+      "date": "2027-01-18",
+      "event": "Martin Luther King Jr. Day",
+      "source": "federal holiday calendar"
+    },
+    {
+      "date": "2027-02-14",
+      "event": "Valentine's Day & Super Bowl LXI (SoFi Stadium, Inglewood, CA)",
+      "source": "https://www.nfl.com/ (verified 2026-12-26)"
+    },
+    {
+      "date": "2027-02-15",
+      "event": "Presidents' Day",
+      "source": "federal holiday calendar"
+    }
+  ],
+  "google_business_profile_snapshot_2026_12_27": {
+    "reviews_total": 523,
+    "reviews_replied": 523,
+    "reply_rate": 1.0,
+    "average_rating": 4.8,
+    "media_total": 183,
+    "media_categories": {
+      "INTERIOR": 15,
+      "FOOD_AND_DRINK": 130,
+      "ADDITIONAL": 26,
+      "EXTERIOR": 2,
+      "COVER": 1,
+      "MENU": 8,
+      "PROFILE": 1
+    },
+    "performance_30d": {
+      "views_total": 29900,
+      "direction_requests": 650,
+      "website_clicks": 498,
+      "menu_clicks": 312,
+      "call_clicks": 25
+    }
+  },
+  "live_verified_citations_added_or_repaired_2026_12": [
+    "https://www.cafeography.com/united-states/logan",
+    "https://sodapages.com/businesses/bubblebrew-cafe-bistro",
+    "https://bestofutah.com/breakfast/logan/bubblebrew-cafe-bistro-80dcf356",
+    "https://matchaplaces.com/places/plc_e59d061772-bubblebrew-cafe-and-bistro-logan",
+    "https://findlocalcoffeeshops.com/utah/logan/bubblebrew-cafe-bistro/",
+    "https://bubblebrew-cafe-and-bistro-logan.localcafes.net/",
+    "https://greaterutah.com/places/bubblebrew-cafe-bistro/"
+  ],
+  "round9_10_first_party_regional_guides": {
+    "disclosure": "First-party companion guides published by BubbleBrew Cafe & Bistro.",
+    "foodlogan_com_17_urls_new": [
+      "https://foodlogan.com/new-years-eve-and-new-years-day-restaurants-logan-utah/",
+      "https://foodlogan.com/usu-spring-semester-2027-student-dining-guide-logan/",
+      "https://foodlogan.com/logan-utah-2027-winter-holiday-and-event-dining-calendar/"
+    ],
+    "coffeelogan_net_17_urls_new": [
+      "https://coffeelogan.net/new-years-eve-and-new-years-day-coffee-and-drinks-logan-utah/",
+      "https://coffeelogan.net/january-2027-dry-january-sugar-free-and-zero-proof-drinks-logan/",
+      "https://coffeelogan.net/usu-spring-2027-study-drinks-coffee-and-wifi-logan/"
+    ],
+    "dirtysodas_net_206_urls_new": [
+      "https://www.dirtysodas.net/guides/dry-january-sugar-free-dirty-soda-utah/",
+      "https://www.dirtysodas.net/guides/new-years-eve-alcohol-free-dirty-sodas/"
+    ]
+  }
+}

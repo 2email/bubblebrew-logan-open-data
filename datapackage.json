@@ -198,6 +198,15 @@
       "encoding": "utf-8",
       "bytes": 4812,
       "hash": "sha256:44c2a30d9a3a0bcb1df957607c54a651c85fb2c84167a7f2913401e77e8197bd"
+    },
+    {
+      "name": "q1-2027-regional-guides-and-calendar",
+      "path": "q1-2027-regional-guides-and-calendar.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 3956,
+      "hash": "sha256:9770ed2eb2843d094e395e2448a85a81f8d6b17448e70ca228659b9fc3af3b5c"
     }
   ]
 }
